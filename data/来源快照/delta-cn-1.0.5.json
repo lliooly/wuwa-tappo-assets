@@ -1,0 +1,96 @@
+{
+  "snapshot": {
+    "capturedAtUtc": "2026-11-20T08:25:35+00:00",
+    "activityConfig": "https://api-mc-wuwatappo.kurogames-global.com/api/common/activity-config",
+    "atlas": "https://api-mc-wuwatappo.kurogames-global.com/api/common/atlas",
+    "appearanceHostIndex": "https://mc-wuwatappo.kurogames-global.com/app/json-host/appearance_asset_host.json",
+    "appearanceCatalog": "https://mc-wuwatappo.kurogames-global.com/app/asset-json/appearance_asset.json?t=1795140052",
+    "dictionaryHostIndex": "https://mc-wuwatappo.kurogames-global.com/app/json-host/dict_host.json",
+    "assetsHost": "https://mc-wuwatappo.kurogames-global.com",
+    "assetsJsonTimestamp": 1795140052323,
+    "baseSnapshotAtUtc": "2026-10-30T10:14:28.526769+00:00"
+  },
+  "metadataHashes": {
+    "activity-config.json": "09cdbea0cab35bb2ba77ed4690af43d89cea2b5010432df2be48c89ef8346d9e",
+    "appearance_asset.json": "0ca5c46beed0d7bc2ff7f3ab9d497a53180736054113f2e1a2bca05e584e8ef2",
+    "appearance_asset_host.json": "da4268f561995122acaf58fe7482428ea989e103798bc7ace8b08f08a477a4b4",
+    "atlas.json": "7c713477d593f8c255d92e532e7a108a78c8b32de556c529c5c2dc00fcd5a859"
+  },
+  "itemCount": 899,
+  "type": "character_skin",
+  "assetId": 2773,
+  "atlasAssetId": 1161,
+  "nameZh": "菲比 · 经典",
+  "officialFilename": "role_1506_1001.png",
+  "changes": [
+    {
+      "field": "image",
+      "previous": {
+        "path": "assets/角色/完整图/role_1506_1001.png",
+        "sha256": "47bf6fe3a7652ad978bef9febc7761c25ae0a5161346228b0952116abddc900e",
+        "size": 44331,
+        "dimensions": [
+          560,
+          560
+        ],
+        "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/4cc391ca-ca17-47b7-8197-01d0681af691.png?v=1791270701289"
+      },
+      "current": {
+        "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
+        "size": 44478,
+        "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c",
+        "dimensions": [
+          560,
+          560
+        ],
+        "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png?v=1793950288911"
+      }
+    },
+    {
+      "field": "head1",
+      "previous": {
+        "path": "assets/角色/头部分层/role_1506_1001_head_1.png",
+        "sha256": "09785ec26d32b0833b3ee12ef67dff9784993c5bd37602a9a2af9897fe3d9f80",
+        "size": 39629,
+        "dimensions": [
+          560,
+          560
+        ],
+        "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/d8951e6d-f294-43da-986b-a0263222c4ea.png?v=1791270701289"
+      },
+      "current": {
+        "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
+        "size": 40238,
+        "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf",
+        "dimensions": [
+          560,
+          560
+        ],
+        "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png?v=1793950288911"
+      }
+    },
+    {
+      "field": "head2",
+      "previous": {
+        "path": "assets/角色/头部分层/role_1506_1001_head_2.png",
+        "sha256": "1057c321536db154da1809961cfac572d9606d6e9090e54a5698304a5af628e5",
+        "size": 39901,
+        "dimensions": [
+          560,
+          560
+        ],
+        "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/5f8d36df-03c8-4ee2-8a27-44e28c37c09a.png?v=1791270701289"
+      },
+      "current": {
+        "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
+        "size": 39528,
+        "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9",
+        "dimensions": [
+          560,
+          560
+        ],
+        "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/8385898e-73fc-4bbb-a174-e5cce229af60.png?v=1793950288911"
+      }
+    }
+  ]
+}

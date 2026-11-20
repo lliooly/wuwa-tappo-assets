@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "capturedAtUtc": "2026-10-30T10:14:28.526769+00:00",
-  "sourceVersion": "Wuwa Tappo CN 1.0.2",
+  "sourceVersion": "Wuwa Tappo CN 1.0.5",
   "itemCount": 899,
   "counts": {
     "accessory": 135,
@@ -35413,14 +35413,14 @@
           "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character_atlas/115a59cb-fe3e-49a4-9f88-9af71979ba10.png?v=1791270863344"
         },
         "image": {
-          "path": "assets/角色/完整图/role_1506_1001.png",
-          "sha256": "47bf6fe3a7652ad978bef9febc7761c25ae0a5161346228b0952116abddc900e",
-          "size": 44331,
+          "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
+          "size": 44478,
+          "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c",
           "dimensions": [
             560,
             560
           ],
-          "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/4cc391ca-ca17-47b7-8197-01d0681af691.png?v=1791270701289"
+          "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png?v=1793950288911"
         },
         "body1": {
           "path": "assets/角色/身体分层/role_1506_1001_body_1.png",
@@ -35453,24 +35453,24 @@
           "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/de757b40-2ccb-4f76-acec-c274068a432f.png?v=1791270701289"
         },
         "head1": {
-          "path": "assets/角色/头部分层/role_1506_1001_head_1.png",
-          "sha256": "09785ec26d32b0833b3ee12ef67dff9784993c5bd37602a9a2af9897fe3d9f80",
-          "size": 39629,
+          "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
+          "size": 40238,
+          "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf",
           "dimensions": [
             560,
             560
           ],
-          "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/d8951e6d-f294-43da-986b-a0263222c4ea.png?v=1791270701289"
+          "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png?v=1793950288911"
         },
         "head2": {
-          "path": "assets/角色/头部分层/role_1506_1001_head_2.png",
-          "sha256": "1057c321536db154da1809961cfac572d9606d6e9090e54a5698304a5af628e5",
-          "size": 39901,
+          "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
+          "size": 39528,
+          "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9",
           "dimensions": [
             560,
             560
           ],
-          "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/5f8d36df-03c8-4ee2-8a27-44e28c37c09a.png?v=1791270701289"
+          "sourceUrl": "https://mc-wuwatappo.kurogames-global.com/character/8385898e-73fc-4bbb-a174-e5cce229af60.png?v=1793950288911"
         }
       },
       "atlasEntry": {
@@ -35485,7 +35485,7 @@
       },
       "assetMetadata": {
         "game_role_id": 1506,
-        "url": "character/4cc391ca-ca17-47b7-8197-01d0681af691.png?v=1791270701289",
+        "url": "character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png?v=1793950288911",
         "offset_x": 0,
         "offset_y": 0,
         "my_offset_x": 0,
@@ -35498,7 +35498,7 @@
           "my_offset_y": 0
         },
         "head1": {
-          "url": "character/d8951e6d-f294-43da-986b-a0263222c4ea.png?v=1791270701289",
+          "url": "character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png?v=1793950288911",
           "offset_x": 0,
           "offset_y": 0,
           "my_offset_x": 0,
@@ -35512,7 +35512,7 @@
           "my_offset_y": 0
         },
         "head2": {
-          "url": "character/5f8d36df-03c8-4ee2-8a27-44e28c37c09a.png?v=1791270701289",
+          "url": "character/8385898e-73fc-4bbb-a174-e5cce229af60.png?v=1793950288911",
           "offset_x": 0,
           "offset_y": 0,
           "my_offset_x": 0,
@@ -73352,5 +73352,6 @@
         "my_offset_y": 0
       }
     }
-  ]
+  ],
+  "lastVerifiedAtUtc": "2026-11-20T08:25:35+00:00"
 }

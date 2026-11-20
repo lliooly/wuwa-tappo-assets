@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256",
-  "fileCount": 2792,
+  "fileCount": 2795,
   "files": [
     {
       "path": "assets/图标/Windows原生/app.ico",
@@ -13961,6 +13961,21 @@
       "path": "assets/配件/素材图/accessory_1134.png",
       "size": 31055,
       "sha256": "432b0587e3cf9eeb84f649c0b252bde56c4bb32e72a7b450f288238e946354dd"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
+      "size": 44478,
+      "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
+      "size": 40238,
+      "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
+      "size": 39528,
+      "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9"
     }
   ]
 }

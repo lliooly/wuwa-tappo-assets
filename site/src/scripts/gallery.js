@@ -20,6 +20,7 @@ const translations = {
   '素材图鉴': 'Asset gallery', '素材归档': 'Asset archive', '分类': 'Categories',
   '角色': 'Characters', '配件': 'Accessories', '表情': 'Emotes', '界面': 'Interface', '图标': 'Icons', '字体': 'Fonts',
   '图鉴图': 'Atlas', '完整图': 'Full image', '头部分层': 'Head layers', '身体分层': 'Body layers', '内置默认': 'Built-in defaults', '素材图': 'Source image',
+  '历史版本': 'Previous versions', '旧版素材': 'Previous asset', '当前版本': 'Current asset', '素材更新日志': 'Asset changelog',
   '原版': 'Original', '登录SDK': 'Login SDK', 'Windows原生': 'Windows native', '发行包': 'Distribution',
   '头部 1': 'Head 1', '头部 2': 'Head 2', '身体 1': 'Body 1', '身体 2': 'Body 2', '身体 3': 'Body 3',
   '项': 'items', '查看': 'View', '查看源码': 'View source', '关闭': 'Close', '仓库路径': 'Repository path', '历史名称': 'Historical name',

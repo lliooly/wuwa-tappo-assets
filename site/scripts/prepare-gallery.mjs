@@ -5,17 +5,19 @@ import { fileURLToPath } from 'node:url';
 const siteRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const repoRoot = resolve(siteRoot, '..');
 const readJson = async (path) => JSON.parse(await readFile(resolve(repoRoot, path), 'utf8'));
-const [catalog, inventory, aliasIndex] = await Promise.all([
+const [catalog, inventory, aliasIndex, revision, bundled] = await Promise.all([
   readJson('data/catalog.json'),
   readJson('data/files.json'),
   readJson('data/aliases.json'),
+  readJson('data/来源快照/delta-cn-1.0.5.json'),
+  readJson('data/来源快照/bundled-images-cn-1.0.5.json'),
 ]);
 
 const definitions = [
   { id: 'character', label: '角色', folders: ['角色'], groups: ['图鉴图', '完整图', '头部分层', '身体分层', '内置默认'] },
   { id: 'accessory', label: '配件', folders: ['配件'], groups: ['图鉴图', '素材图', '内置默认'] },
   { id: 'emote', label: '表情', folders: ['表情'], groups: ['素材图', '内置默认'] },
-  { id: 'interface', label: '界面', folders: ['界面'], groups: ['原版', '登录SDK'] },
+  { id: 'interface', label: '界面', folders: ['界面'], groups: ['1.0.5', '原版', '登录SDK'] },
   { id: 'icon', label: '图标', folders: ['图标'], groups: ['Windows原生', '发行包'] },
   { id: 'font', label: '字体', folders: ['字体'], groups: ['字体'] },
 ];
@@ -29,6 +31,9 @@ const groupsForKeys = {
 };
 const keyLabels = { atlas: '图鉴图', image: '素材图', head1: '头部 1', head2: '头部 2', body1: '身体 1', body2: '身体 2', body3: '身体 3' };
 const indexedPaths = new Set();
+const revisionsByCurrent = new Map(revision.changes.map(change => [change.current.path, change]));
+const revisionsByPrevious = new Map(revision.changes.map(change => [change.previous.path, change]));
+const bundledByPath = new Map(bundled.files.map(file => [file.path, file]));
 let nextId = 0;
 
 function add(category, entry) {
@@ -48,14 +53,15 @@ for (const item of catalog.items) {
     const file = item.files?.[key];
     if (!file?.path) continue;
     indexedPaths.add(file.path);
+    const updated = revisionsByCurrent.get(file.path);
     add(byId[categoryId], {
       group,
       name: item.nameZh || item.officialFilename,
       filename: basename(file.path),
       path: file.path,
       dimensions: file.dimensions ?? null,
-      search: [item.officialFilename, item.assetId, item.atlasAssetId].filter((value) => value != null).join(' '),
-      related,
+      search: [item.officialFilename, item.assetId, item.atlasAssetId, updated ? bundled.clientVersion : ''].filter((value) => value != null).join(' '),
+      related: updated ? [...related, { label: '旧版素材', path: updated.previous.path }] : related,
     });
   }
 }
@@ -65,15 +71,17 @@ for (const file of inventory.files) {
   const parts = file.path.split('/');
   const definition = definitions.find(({ folders }) => folders.includes(parts[1]));
   if (!definition) continue;
-  const group = definition.id === 'font' ? '字体' : parts[2];
+  const historical = revisionsByPrevious.get(file.path);
+  const component = bundledByPath.get(file.path);
+  const group = historical ? '历史版本' : component ? bundled.clientVersion : definition.id === 'font' ? '字体' : parts[2];
   add(byId[definition.id], {
     group,
-    name: basename(file.path),
+    name: historical ? revision.nameZh : component ? '移除表情／房间成员' : basename(file.path),
     filename: basename(file.path),
     path: file.path,
-    dimensions: null,
-    search: '',
-    related: [],
+    dimensions: historical?.previous.dimensions ?? component?.dimensions ?? null,
+    search: historical ? revision.officialFilename : component ? bundled.clientVersion : '',
+    related: historical ? [{ label: '当前版本', path: historical.current.path }] : [],
   });
 }
 

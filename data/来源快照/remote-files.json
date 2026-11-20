@@ -1,6 +1,6 @@
 {
-  "description": "官方公开素材 URL 到仓库中实际文件的对应关系",
-  "fileCount": 3098,
+  "description": "官方公开素材 URL 到仓库实际文件的对应关系，包含已归档的历史 URL",
+  "fileCount": 3101,
   "files": [
     {
       "path": "assets/配件/素材图/accessory_1006.png",
@@ -58863,6 +58863,63 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/ffd0ae3a-3bd1-474a-98fa-053aa8686418.png"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
+      "size": 44478,
+      "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c",
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png?v=1793950288911",
+      "dimensions": [
+        560,
+        560
+      ],
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "2773",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
+      "size": 40238,
+      "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf",
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png?v=1793950288911",
+      "dimensions": [
+        560,
+        560
+      ],
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "2773",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
+      "size": 39528,
+      "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9",
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/8385898e-73fc-4bbb-a174-e5cce229af60.png?v=1793950288911",
+      "dimensions": [
+        560,
+        560
+      ],
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "2773",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/8385898e-73fc-4bbb-a174-e5cce229af60.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256",
-  "fileCount": 2791,
+  "fileCount": 2792,
   "files": [
     {
       "path": "assets/图标/Windows原生/app.ico",
@@ -641,6 +641,11 @@
       "path": "assets/界面/原版/preview-emote-remove.png",
       "size": 1504,
       "sha256": "3160bb3d705368b5a291a681491b49388d6fb72baac41c5ce066aa0722a28165"
+    },
+    {
+      "path": "assets/界面/原版/版本/1.0.5/preview-emote-remove.png",
+      "size": 998,
+      "sha256": "7805ecfd3f2d25f6235d178d1186ccfc50f9fa266b2120ba31a4d11b122e8faf"
     },
     {
       "path": "assets/界面/原版/preview-main-mask.png",

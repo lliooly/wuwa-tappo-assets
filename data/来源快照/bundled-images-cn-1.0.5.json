@@ -1,0 +1,20 @@
+{
+  "clientVersion": "1.0.5",
+  "windowsMainSha256": "06a7222645e5da3a86baeaea3bb61a1f63c0408df1e21d5b985a9eb01054b7ae",
+  "files": [
+    {
+      "path": "assets/界面/原版/版本/1.0.5/preview-emote-remove.png",
+      "size": 998,
+      "sha256": "7805ecfd3f2d25f6235d178d1186ccfc50f9fa266b2120ba31a4d11b122e8faf",
+      "dimensions": [
+        22,
+        22
+      ],
+      "bundle": "assets/index-DMZxgGaC.css",
+      "selectors": [
+        ".preview-emote-remove",
+        ".room-members .room-kick-btn"
+      ]
+    }
+  ]
+}

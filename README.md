@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/界面/原版/logo.png" width="150" alt="Wuwa Tappo 标识">
   <h1>Wuwa Tappo 素材归档</h1>
-  <p><strong>为 Wuwa Tappo CN 1.0.3 整理可追溯的客户端素材与公开图鉴数据。</strong></p>
+  <p><strong>为 Wuwa Tappo CN 1.0.6 整理可追溯的客户端素材与公开图鉴数据。</strong></p>
   <p>提供按用途分类的素材文件、机器可读索引，以及可搜索的在线图鉴，方便查找、核对和集成。</p>
   <p>
     <a href="https://lliooly.github.io/wuwa-tappo-assets/">在线图鉴 ↗</a> ·
@@ -13,19 +13,19 @@
   </p>
   <p>
     <a href="https://github.com/lliooly/wuwa-tappo-assets/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/lliooly/wuwa-tappo-assets/pages.yml?branch=main&style=flat-square&label=Pages" alt="GitHub Pages 工作流状态"></a>
-    <img src="https://img.shields.io/badge/reference-Wuwa_Tappo_CN_1.0.3-6F5B95?style=flat-square" alt="参考版本：Wuwa Tappo CN 1.0.3">
-    <img src="https://img.shields.io/badge/catalog-899_entries-23856D?style=flat-square" alt="公开图鉴：899 个条目">
+    <img src="https://img.shields.io/badge/reference-Wuwa_Tappo_CN_1.0.6-6F5B95?style=flat-square" alt="参考版本：Wuwa Tappo CN 1.0.6">
+    <img src="https://img.shields.io/badge/catalog-929_entries-23856D?style=flat-square" alt="公开图鉴：929 个条目">
   </p>
 </div>
 
 <a id="overview"></a>
 ## 项目概览
 
-本仓库是 Wuwa Tappo CN 1.0.3 的非官方素材与数据快照，整理客户端内置资源和公开图鉴中的角色、配件及表情素材。仓库同时提供目录说明、逐文件校验数据，以及由同一份索引生成的静态图库。
+本仓库是 Wuwa Tappo CN 1.0.6 的非官方素材与数据快照，整理客户端内置资源和公开图鉴中的角色、配件及表情素材。仓库同时提供目录说明、逐文件校验数据，以及由同一份索引生成的静态图库。
 
-公开图鉴快照记录 **899 个条目**：260 个角色外观、135 个配件和 504 个表情。索引指向 3,098 个图片地址；按文件内容去重后，初始快照保存 2,791 个素材文件。快照日期为 **2026-10-30**。
+公开图鉴快照记录 **929 个条目**：272 个角色外观、135 个配件和 522 个表情。最新全量核对日期为 **2026-12-01**；公开素材索引中的 3,218 个当前图片地址均已下载并核验 SHA-256。初始 1.0.3 来源快照及历史素材保留。
 
-**国服 1.0.5 素材更新**。收录菲比 · 经典的新版完整图与两张头部分层，以及表情和房间共用的移除图标。素材清单共 2,795 个文件。在线图鉴可从「角色 → 完整图／头部分层」和「界面 → 1.0.5」查看新版素材。[1.0.5 核对记录](changelog/cn-1.0.5.md) · [全部更新日志](changelog/README.md)
+**国服 1.0.6 素材更新**。新增锁暝、莉莉各 6 个外观和 9 个表情，共 102 张角色与表情图片；另补收安装器侧栏 BMP 及当日登录 SDK 标识图。素材清单共 2,899 个文件、552 个历史路径别名。此前菲比的 1.0.5 新版完整图、头部和移除按钮继续保留。[1.0.6 全量核对记录](changelog/cn-1.0.6.md) · [全部更新日志](changelog/README.md)
 
 > **非官方归档。** 本仓库不代表库洛游戏或其关联公司，也不声明获得素材再分发授权。仓库公开不等于素材获得开放许可；使用前请核对权利人和适用规则。
 
@@ -41,9 +41,9 @@
 
 | 类别 | 内容 | 浏览索引 |
 | --- | --- | --- |
-| [角色](assets/角色) | 260 个角色外观，含完整图、图鉴图及头身动作分层 | [角色图鉴](docs/图鉴/角色.md) |
+| [角色](assets/角色) | 272 个角色外观，含完整图、图鉴图及头身动作分层 | [角色图鉴](docs/图鉴/角色.md) |
 | [配件](assets/配件) | 135 个配件，区分佩戴素材图和图鉴图 | [配件图鉴](docs/图鉴/配件.md) |
-| [表情](assets/表情) | 504 个表情；当前快照中相同的图鉴图与素材图共用文件 | [表情图鉴](docs/图鉴/表情.md) |
+| [表情](assets/表情) | 522 个表情；当前快照中相同的图鉴图与素材图共用文件 | [表情图鉴](docs/图鉴/表情.md) |
 | [界面](assets/界面) | 原版界面、安装与登录界面、登录 SDK 图片 | [目录与命名](docs/目录与命名.md) |
 | [图标](assets/图标) | Windows 原生图标和发行包图标 | [目录与命名](docs/目录与命名.md) |
 | [字体](assets/字体) | 客户端中提取的 12 个 WOFF2 字体 | [字体来源与许可](docs/字体授权.md) |
@@ -88,8 +88,8 @@ npm run preview
 | 路径 | 内容 |
 | --- | --- |
 | [`data/catalog.json`](data/catalog.json) | 公开图鉴条目、素材类型、名称、ID、实际文件路径、尺寸、SHA-256 和布局元数据。 |
-| [`data/files.json`](data/files.json) | 2,795 个去重素材文件的路径、大小和 SHA-256。 |
-| [`data/aliases.json`](data/aliases.json) | 534 个历史名称到仓库实际文件路径的映射；映射不是符号链接。 |
+| [`data/files.json`](data/files.json) | 2,899 个去重素材文件的路径、大小和 SHA-256。 |
+| [`data/aliases.json`](data/aliases.json) | 552 个历史名称到仓库实际文件路径的映射；映射不是符号链接。 |
 | [`data/来源快照/`](data/来源快照/) | 公开索引、语言名称、素材地址及本地恢复记录。 |
 | [`docs/`](docs/) | 使用指南、类别图鉴、目录说明、字体许可和权利信息。 |
 | [`changelog/`](changelog/README.md) | 各版本的素材变更与核对记录。 |

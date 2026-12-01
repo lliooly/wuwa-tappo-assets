@@ -1,0 +1,90 @@
+{
+  "activity-config.json": {
+    "size": 204,
+    "sha256": "25498218d3bd8d0e8819d3e5a8900eda84e4b07cb30eb2f912b5f0620d8881a5"
+  },
+  "appearance_asset.json": {
+    "size": 719949,
+    "sha256": "a36b5786f3da9f34f47cfd002b915df9737f82623cb0905fbd5c62d55fbc6ad9"
+  },
+  "appearance_asset_host.json": {
+    "size": 101,
+    "sha256": "6a11829d3158aa85d7f78cc1c2584c62bc20668ce6fec497b69ef158212f68be"
+  },
+  "atlas.json": {
+    "size": 159191,
+    "sha256": "23c8909abda86d36f68b015aa6e80a9f70c1e9dbd07a6ece76bb12842de928fd"
+  },
+  "cdn-files.json": {
+    "size": 1370359,
+    "sha256": "207fbca2994557e4ee6a1061279f96d4c3cfce9cf819eb6a3a4fe0b66cb399db"
+  },
+  "changes.json": {
+    "size": 13775,
+    "sha256": "5881777cc9ff20c5435fde0d04a21c69bba5b61b18877a1f478de6d055cdd863"
+  },
+  "dict-de.json": {
+    "size": 26044,
+    "sha256": "7b46aae2cb8dce2ea072bb4cdb8ad0714d629912a47c7de578eb9909f953faa9"
+  },
+  "dict-en.json": {
+    "size": 23752,
+    "sha256": "c1decd4841e98613ded887cd80709dd6f6bfcc9cbbe5f8698749f44d8a2f0e8c"
+  },
+  "dict-es.json": {
+    "size": 26067,
+    "sha256": "a646a37436a2345a4d3374b7c236777cbc26b767ebaae5ddb496ac1137250c12"
+  },
+  "dict-fr.json": {
+    "size": 27048,
+    "sha256": "fd4a1aae9620ae9ed4bf48490d77cfe56af3332ffa84fb056295f7898cfa2f16"
+  },
+  "dict-jp.json": {
+    "size": 29721,
+    "sha256": "214d201e361eccf591ee80e303b587528d15ac1d787a056859746a22c580c640"
+  },
+  "dict-kr.json": {
+    "size": 27304,
+    "sha256": "d78ef34bdc86487f3bffe1f8fa5872349989d3b95c7a871912530a2a7a8e94c2"
+  },
+  "dict-pt_br.json": {
+    "size": 25673,
+    "sha256": "21dee5025a8082a9d812a177358baae683ebf66bd6422ee0bd6b37c758cf3641"
+  },
+  "dict-th.json": {
+    "size": 40235,
+    "sha256": "a89c4faf77a93788b28984d4a3a0580d2dae1fb66a1ec7961b3299dbddacc873"
+  },
+  "dict-tw.json": {
+    "size": 22368,
+    "sha256": "6c500ce689fbb0e5cebcaa2e3a321d5bc1bc89d1a8a95126e7ab8098b3e0cb33"
+  },
+  "dict-zh.json": {
+    "size": 22338,
+    "sha256": "5524b5e3752e4ec9555aa24ff48406a87638ffeebac48c2d835bb46cd975930c"
+  },
+  "dict_host.json": {
+    "size": 805,
+    "sha256": "64bf2f40b5a11c4a1cc0707c9fc8b756e07050c98671c7686c0f83642884c93c"
+  },
+  "latest.json": {
+    "size": 1342,
+    "sha256": "d293019e7d38b9fd7c5fd2eeb67af0a39124ed5d17c35f5af65cfe22d49f6675"
+  },
+  "latest_host.json": {
+    "size": 93,
+    "sha256": "2194af828b002fbb22ce090c48989d93c730935468e7a40acf3c3926884e8c88"
+  },
+  "package-audit.json": {
+    "size": 296216,
+    "sha256": "49e9881c17fad55cb8cc26685747020d4087ba0b0ad29f22f5f01678b69824e6"
+  },
+  "sdk-check.json": {
+    "size": 416,
+    "sha256": "fc5d6f8bfa023129f6eadb2d5423324ca8c492f2fdc382fce3d40164708c864f"
+  },
+  "sdk-images.json": {
+    "size": 7854,
+    "sha256": "a8b2ec50e9c799745bf092f9a411867a2426a13f936e5d7b99bcfac1cdd50a7b"
+  }
+}

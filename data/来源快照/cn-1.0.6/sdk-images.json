@@ -1,0 +1,251 @@
+{
+  "sources": [
+    {
+      "url": "https://pro-cdn-sdk.kurogame.com/pro/web-sdk/1.x/kr-sdk.js",
+      "sha256": "abbe369e9de8b7572e1124f2186bd68eaa1a7068cb642f1c2f9568ce03d2957f",
+      "size": 370669,
+      "unchanged": false
+    },
+    {
+      "url": "https://pro-cdn-sdk.kurogame.com/pro/web-sdk/1.x/style.css",
+      "sha256": "0593c8dbd7b59f32a091b1ac049f361ab8be7c6b6f54a8c965104b9f49796960",
+      "size": 42274,
+      "unchanged": false
+    }
+  ],
+  "images": [
+    {
+      "sha256": "281ce203466bf1108ebd4f097f2e014604ce618c8074b3eeeb75cc23a960107f",
+      "size": 10973,
+      "mime": "png",
+      "archived": false,
+      "occurrences": [
+        {
+          "file": "sdk-style.css",
+          "offset": 1187,
+          "context": "9729_62{display:block;margin:68px auto 0;width:252px;height:80px;transform:scale(.8);background:url("
+        },
+        {
+          "file": "sdk-style.css",
+          "offset": 17767,
+          "context": "ay:none}._logo_19729_62{margin-top:8px;width:126px;height:40px;transform:scale(1.05);background:url("
+        },
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 43584,
+          "context": "xvcj0iI0Q5RDlEOSIgc3RvcC1vcGFjaXR5PSIwIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+Cg==\",logoPc=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/版本/2026-12-01/logo.png",
+      "dimensions": [
+        540,
+        54
+      ]
+    },
+    {
+      "sha256": "604bd13d986397b3775decf4bc87854010250cdd19bfcea888ca1eb57b072021",
+      "size": 4851,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 14425,
+          "context": "ment\":\"_md-agreement_19729_195\",\"agreement-radio\":\"_agreement-radio_19729_199\",zoomIn:zoomIn$2},bg=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/bg.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "8187030cc6c842b92e9501c2ca2fc9a1043bc80fe1a87e3ee1f08d379e7159f2",
+      "size": 4170,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 20930,
+          "context": "vbG9yPSIjRjlGMkVGIiBzdG9wLW9wYWNpdHk9IjAiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K\",mainBgM=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/mainBgM.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "375e21c101d2c752adcf8019c969a3c10278974ed4ee64a82345ef7b9b6f4a6e",
+      "size": 322,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 26527,
+          "context": "vbG9yPSIjRjJGOUZDIiBzdG9wLW9wYWNpdHk9IjAiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K\",close$1=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/close_1.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "d48ed37c1383087e4d4f6113e4f14773dad51a3010c15d6181bd9ef1c1a963e1",
+      "size": 368,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 26994,
+          "context": "iB0cmFuc2Zvcm09InJvdGF0ZSgtMTM1IDUuOTg5NTYgMjAuMTMxNykiIGZpbGw9IiMyRjJGMkYiLz4KPC9zdmc+Cg==\",arrow=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/arrow.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "41d0d3d7edce119c398627b05581816543d4d510d399f868c704da7ad013f1a7",
+      "size": 692,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 27524,
+          "context": "LjcwNzEwNyAtMC43MDcxMDcgNy41ODU4MiAxNC4yNDI2KSIgZmlsbD0iI0FGQkFDNyIvPgo8L2c+Cjwvc3ZnPgo=\",circle$1=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/circle_1.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "0fec6c437d2ba6a49eb0438c8a5411b6e762cfa955c0e25b43eb8f2dfa40e999",
+      "size": 304,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 28488,
+          "context": "0id2hpdGUiIHN0b3Atb3BhY2l0eT0iMC4wMSIvPgo8L3JhZGlhbEdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPgo=\",arrowBlack=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/arrowBlack.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "b0e0a08c96eb8d0a48516cc17eecbaa0891f794fc6be9ed3b4d19212569eda4d",
+      "size": 563,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 28941,
+          "context": "0cmFuc2Zvcm09InJvdGF0ZSgtNDUgNS4zMDc2MSAxMikiIGZpbGw9IiMyRjJGMkYiLz4KPC9zdmc+Cg==\",arrowBlackRound=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/arrowBlackRound.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "9ab47392e6f5936aa7fb0887ef0ed5d34b830578cd87b1b33ee0c6348d56f487",
+      "size": 145,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 29734,
+          "context": "tPSJ0cmFuc2xhdGUoNS41IDEwKSByb3RhdGUoLTQ1KSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=\",arrowBottom=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/arrowBottom.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "7359e8c7d61705b5b49601ee0f8172b7a5f08f03a9b1de96b60ecf772e7a2168",
+      "size": 465,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 29968,
+          "context": "Zy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0wIDBIMTBMNSA1TDAgMFoiIGZpbGw9IiMzQjNDM0UiLz4KPC9zdmc+Cg==\",btnClear=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/btnClear.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "6d1aa49fc51a122a7244832c9beb3628969e1f854a2de9a28ab246d21c1fee26",
+      "size": 9691,
+      "mime": "svg+xml",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 30624,
+          "context": "c1IiB0cmFuc2Zvcm09InJvdGF0ZSgxMzUgMTQuMDY1OSA2Ljk5NDYzKSIgZmlsbD0iI0ZGRjdGNyIvPgo8L3N2Zz4K\",logo$1=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/logo_1.svg",
+      "dimensions": null
+    },
+    {
+      "sha256": "d4c987741cba5301948e45fe0c9c4eb8898c149b2399dd82a62fd3fa885511e0",
+      "size": 9663,
+      "mime": "png",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 58248,
+          "context": "aNTv22Hgb7DQjV7YEftwW/vgL/MXsCv0aS8usf4dm9Efz6nyC82/D/L4kjv/4fRfZyFx17jxIAAAAASUVORK5CYII=\",logoEn=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/logoEn.png",
+      "dimensions": [
+        936,
+        464
+      ]
+    },
+    {
+      "sha256": "b6ea2b050b0815e2b3940bf56c20255422b2c766b8205d0a30e2fd1b7052aa6c",
+      "size": 74995,
+      "mime": "png",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 71166,
+          "context": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALvL/ATdTLM1nrGSwAAAAAElFTkSuQmCC\",logoEnPc=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/logoPc.png",
+      "dimensions": [
+        7500,
+        750
+      ]
+    },
+    {
+      "sha256": "4579cce8223d1a8474536d71474af4fe3bee6191ec246c7e5f20396e5117e4ae",
+      "size": 1998,
+      "mime": "png",
+      "archived": true,
+      "occurrences": [
+        {
+          "file": "sdk-kr-sdk.js",
+          "offset": 174828,
+          "context": "ading$4,\"loading-icon\":\"_loading-icon_l3mux_53\",\"rotate-animate\":\"_rotate-animate_l3mux_1\"},circle=\""
+        }
+      ],
+      "path": "assets/界面/登录SDK/circle.png",
+      "dimensions": [
+        72,
+        72
+      ]
+    }
+  ],
+  "capturedAtUtc": "2026-12-01T15:41:27.456733+00:00"
+}

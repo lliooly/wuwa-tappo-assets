@@ -1,6 +1,6 @@
 {
   "description": "官方公开素材 URL 到仓库实际文件的对应关系，包含已归档的历史 URL",
-  "fileCount": 3101,
+  "fileCount": 3221,
   "files": [
     {
       "path": "assets/配件/素材图/accessory_1006.png",
@@ -6064,6 +6064,25 @@
       "cdnPath": "character/08324413-05a7-4fc5-8dd5-9d0fca0f01a1.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1006_body_3.png",
+      "size": 22925,
+      "sha256": "832e9bcc885e34130cfa14080b72fc33c765735195f86565480d76c7a27d18a3",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/084ee490-72e1-4ff9-8bee-59c7a5d35551.png?v=1796035042097",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3215",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/084ee490-72e1-4ff9-8bee-59c7a5d35551.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1502_1005_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/08955a2a-8a35-446a-89d4-48b2fc733699.png?v=1791275562460",
       "size": 12890,
@@ -6254,6 +6273,25 @@
       "cdnPath": "character/0a32c38f-5654-4426-8551-991896fbf2c3.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1003_body_3.png",
+      "size": 10922,
+      "sha256": "561636a85ced8eb44adaf8c01b8d68cb9c7cba1202cf9ce4b2d32dd8754d4914",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/0a353ef3-7182-4d34-aadc-d03580cde9ac.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3113",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/0a353ef3-7182-4d34-aadc-d03580cde9ac.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1509_1005_body_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/0a87c84b-708b-46c4-98bb-a62a69f85c48.png?v=1791275563614",
       "size": 4407,
@@ -6366,6 +6404,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/0b6d5306-bc8c-4963-aa3e-0bb081c0d22b.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1002_body_2.png",
+      "size": 15451,
+      "sha256": "dcee40621783b1b3015f2885a02b7e654040dcd3c6e8348c98b595548d4ae1ad",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/0c0e3c88-e59c-4749-ae3a-194e19a85381.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3119",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/0c0e3c88-e59c-4749-ae3a-194e19a85381.png"
     },
     {
       "path": "assets/角色/身体分层/role_1301_1001_body_1.png",
@@ -6672,6 +6729,25 @@
       "cdnPath": "character/0e73e917-79e9-4fbc-bb28-5a0c2f6db5ef.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1005_body_1.png",
+      "size": 5794,
+      "sha256": "7f7ffe3b3e2c8b76dacd032a1065a8068d098afc2b700672af4b0bc2c813d208",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/0e78bb3e-7cf2-4dbf-93de-bf7f0e797bb5.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3147",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/0e78bb3e-7cf2-4dbf-93de-bf7f0e797bb5.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1407_1006_body_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/0e83f2d9-20a8-4aee-be3e-7505e895e9a0.png?v=1791770690011",
       "size": 11032,
@@ -6843,6 +6919,25 @@
       "cdnPath": "character/0fe3a768-a572-4241-92fb-7a9a6f2f8228.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1004_body_2.png",
+      "size": 17675,
+      "sha256": "3c991c89ec2649ae8b9f5440a0bc0b08e3cac2270da84409c25d448b5f84c19d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/10054ff5-efa5-4cd4-809e-df74aca7b40f.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3195",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/10054ff5-efa5-4cd4-809e-df74aca7b40f.png"
+    },
+    {
       "path": "assets/角色/完整图/role_1407_1006.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/10213c1d-fc46-46c8-95ac-7959dd924a5e.png?v=1791770690011",
       "size": 40770,
@@ -6917,6 +7012,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/11227f58-a76f-4f8f-894b-4182df0fe8ce.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1004_body_3.png",
+      "size": 17683,
+      "sha256": "8819b812433bf63c09a77087dec0ec9d13e3341f574fdf9d5d8e06c3444a1004",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/116649ce-1371-47a6-adf6-a0b6d97d48cc.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3195",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/116649ce-1371-47a6-adf6-a0b6d97d48cc.png"
     },
     {
       "path": "assets/角色/身体分层/role_1302_1003_body_3.png",
@@ -7071,6 +7185,25 @@
       "cdnPath": "character/127cfd3d-84e5-4fb2-866a-e22119c1ebdd.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1005_body_3.png",
+      "size": 6259,
+      "sha256": "2a66a67ff4e06287c04bfe6fa69308d30228b719782fdd26109c62f906f7a403",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/128891ca-84cf-464f-9ded-3013959f0ffc.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3153",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/128891ca-84cf-464f-9ded-3013959f0ffc.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1404_1002_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/12c21103-a57a-4b1b-927c-eed7a445a734.png?v=1791272943701",
       "size": 49179,
@@ -7145,6 +7278,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/135a0d5b-9e44-4c9d-8a61-865104843ced.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1006_head_2.png",
+      "size": 62265,
+      "sha256": "0dc6c06db92e5860e8aab3b30af53d1d1a94e757c8754cbc157fe072d9f63967",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/136769b8-15f7-429c-9d3a-7a84627292d6.png?v=1796035226408",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3210",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/136769b8-15f7-429c-9d3a-7a84627292d6.png"
     },
     {
       "path": "assets/角色/身体分层/role_1110_1004_body_1.png",
@@ -7679,6 +7831,25 @@
       "cdnPath": "character/1867d0d5-594d-480c-b1cf-b004654df8b3.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1004_head_1.png",
+      "size": 54695,
+      "sha256": "4734ba73efea4c00a548b3a8945d115091022af99d1ecef30740f0079f36ba1d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/1871da3a-1922-44b4-99ad-3033268c52bc.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3201",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/1871da3a-1922-44b4-99ad-3033268c52bc.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1608_1002_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/18721eb1-fffd-4eae-8b4a-793390026aa7.png?v=1791272947930",
       "size": 56259,
@@ -7981,6 +8152,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/1aa9e6d0-3080-4cdf-9af4-d2a3b7af77f8.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1006_head_1.png",
+      "size": 76160,
+      "sha256": "b447dbd44d37eae89e7c8f2640161aa91979580e71a040323f3d013da768c43a",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/1ab62599-a169-45dc-9310-92bcd2f2bc1f.png?v=1796035042097",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3215",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/1ab62599-a169-45dc-9310-92bcd2f2bc1f.png"
     },
     {
       "path": "assets/角色/身体分层/role_1209_1001_body_3.png",
@@ -8705,6 +8895,25 @@
       "cdnPath": "character/228b5be4-9a53-4238-a3b8-3604a0f198d0.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1003_body_3.png",
+      "size": 10959,
+      "sha256": "964bd599a3ff930ee37179e595edda998907260ae42106f58f7690d04ab2d444",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/2292a77f-acf4-4ab9-826e-e5077c52337b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3107",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/2292a77f-acf4-4ab9-826e-e5077c52337b.png"
+    },
+    {
       "path": "assets/角色/完整图/role_1208_1001.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/22b5d20f-64c2-4007-90c0-3761d2453027.png?v=1791270692221",
       "size": 32377,
@@ -8762,6 +8971,25 @@
       "cdnPath": "character/23058517-e724-40b7-804f-ace86486bdab.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1001_body_2.png",
+      "size": 9045,
+      "sha256": "a9d795f4c97f6137d353dc4c5a32e1f3483ca400bdf5a567c5447d6b2a250518",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/230d8421-9da3-4c84-8666-f642bcbad020.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3133",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/230d8421-9da3-4c84-8666-f642bcbad020.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1106_1001_head_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/231da239-bb72-4625-8747-225989ec6222.png?v=1791270689726",
       "size": 48953,
@@ -8817,6 +9045,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/237d9d0c-ee68-4ca8-b71c-6de9fee2e530.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1005_head_2.png",
+      "size": 37203,
+      "sha256": "1a7849cfcad43c4381b687b52b6633eddb25178f962088566f1da0b58b4e0e50",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/23870f3c-33d5-44e6-874c-b9ca0b33909a.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3147",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/23870f3c-33d5-44e6-874c-b9ca0b33909a.png"
     },
     {
       "path": "assets/角色/头部分层/role_1501_1003_head_1.png",
@@ -9197,6 +9444,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/257952e9-7ff7-4cde-986e-767dd5ad1fc0.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1005_body_2.png",
+      "size": 5919,
+      "sha256": "4bae7b686cfe315ccc73190aad0d7eefd72a493675bc042fa22f5408149fc020",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/25bb807a-fa8e-4ada-9083-94a3fbf15388.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3147",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/25bb807a-fa8e-4ada-9083-94a3fbf15388.png"
     },
     {
       "path": "assets/角色/身体分层/role_1412_1004_body_3.png",
@@ -9710,6 +9976,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/2b0e74cd-022e-4ac7-b72e-44fe0c224735.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1001.png",
+      "size": 46765,
+      "sha256": "1a90b34c77edfa4f3f08289118dc8c2dcb8cd69940763ee99ba9be8f8cba13be",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/2b1c41ab-7379-4dc1-8379-3ba618b5cfe3.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3134",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/2b1c41ab-7379-4dc1-8379-3ba618b5cfe3.png"
     },
     {
       "path": "assets/角色/头部分层/role_1210_1001_head_2.png",
@@ -11555,6 +11840,25 @@
       "cdnPath": "character/3a321017-5f8c-4086-a6af-2d08164b1313.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1004_head_2.png",
+      "size": 54269,
+      "sha256": "f4be43f6ea907b5a5b88c51cfa14fd1cfc79d7c73b61aa2ea17a20813a04cf82",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/3a62e9db-c131-4146-b17d-40795ec909b8.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3201",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/3a62e9db-c131-4146-b17d-40795ec909b8.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1208_1001_body_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/3a8260ca-5ad4-405f-8690-dd364e4a3af6.png?v=1791270692221",
       "size": 10750,
@@ -11612,6 +11916,25 @@
       "cdnPath": "character/3ac432ce-67f0-4190-8764-4978a712351b.png"
     },
     {
+      "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
+      "size": 44478,
+      "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c",
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png?v=1793950288911",
+      "dimensions": [
+        560,
+        560
+      ],
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "2773",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1509_1005_body_3.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/3b6f5a6f-7552-4e73-8d3d-b970b404bd88.png?v=1791275563614",
       "size": 4338,
@@ -11629,6 +11952,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/3b6f5a6f-7552-4e73-8d3d-b970b404bd88.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1002_head_2.png",
+      "size": 182836,
+      "sha256": "db55a131f34fb5d5ef81d71170424fd98366cde3971a498ba04aa828ac3a2c33",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/3b728329-752b-4b11-9b5d-ae733d5fd38e.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3119",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/3b728329-752b-4b11-9b5d-ae733d5fd38e.png"
     },
     {
       "path": "assets/角色/头部分层/role_1105_1002_head_1.png",
@@ -11781,6 +12123,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/3c2a130f-d530-4835-8072-5cae8e2299dc.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1001_head_2.png",
+      "size": 41938,
+      "sha256": "847f56519c09c3e6965d899c69a15ff543f046b55bf771f7a12af3b8a6669430",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/3c5e3bab-3de5-481d-a745-610cc79b558b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3134",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/3c5e3bab-3de5-481d-a745-610cc79b558b.png"
     },
     {
       "path": "assets/角色/身体分层/role_1412_1006_body_3.png",
@@ -12676,6 +13037,25 @@
       "cdnPath": "character/43095fb2-30be-4745-9545-e97272c79de5.png"
     },
     {
+      "path": "assets/角色/完整图/role_1312_1003.png",
+      "size": 43716,
+      "sha256": "574732d9e9c9e6a3ca3ea80cd4d61e6f522cb9e5db3f481f21f9437c56d8738e",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/432b90ec-0527-477e-9e58-4990a1fe9a56.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3113",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/432b90ec-0527-477e-9e58-4990a1fe9a56.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1413_1003_body_3.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/43d5646e-5cb8-4f65-8271-71c44dfc90cd.png?v=1791273781833",
       "size": 11867,
@@ -13130,6 +13510,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/4690f245-d118-4152-9022-71f1cd571ecf.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1002_head_1.png",
+      "size": 188761,
+      "sha256": "73b262ff572e239d717e6b082910e04daf0ae345a7967a0b3e987d42283b3b63",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/469d0c55-6f05-48eb-848a-d8ced1215261.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3119",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/469d0c55-6f05-48eb-848a-d8ced1215261.png"
     },
     {
       "path": "assets/角色/头部分层/role_1311_1004_head_2.png",
@@ -13778,6 +14177,25 @@
       "cdnPath": "character/4e0b39e5-4a0b-4d73-816d-13e1d826a34e.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1512_1003_head_1.png",
+      "size": 42419,
+      "sha256": "3516d882364aa9dd2668b598a347413c5385be3924259121937aa7fb627391ef",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/4e24c86e-71c0-4059-9377-0e0378302229.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3107",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/4e24c86e-71c0-4059-9377-0e0378302229.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1212_1001_head_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/4e51f50a-c830-49ac-8b47-f2cc47788631.png?v=1791270693897",
       "size": 31592,
@@ -14006,6 +14424,25 @@
       "cdnPath": "character/4fd5c8b3-e8e0-4716-a874-ba3ca75c501d.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1002_head_2.png",
+      "size": 175814,
+      "sha256": "d2680657881cd5786d3583bfe5e9ab3e057544fe3cf9850acc927ccfeddcd93d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/4fe4f6e3-42d6-43e7-87dc-14f9260668af.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3125",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/4fe4f6e3-42d6-43e7-87dc-14f9260668af.png"
+    },
+    {
       "path": "assets/角色/完整图/role_1606_1002.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/5044797d-4c77-48dd-9d4a-b3a8b9f9434a.png?v=1791272947024",
       "size": 63269,
@@ -14194,6 +14631,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/518d5c7c-6743-45d2-93d9-81e993a44d18.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1006_body_1.png",
+      "size": 22600,
+      "sha256": "549b6230bfd4d241decd275384eeb024b340a337c348a8f4d90d19887bfd5937",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/51bbdb02-347f-4e72-804e-ef0efef99c04.png?v=1796035226408",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3210",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/51bbdb02-347f-4e72-804e-ef0efef99c04.png"
     },
     {
       "path": "assets/角色/头部分层/role_1110_1003_head_2.png",
@@ -14633,6 +15089,25 @@
       "cdnPath": "character/55d4afae-95cc-4d24-b7d1-eb18874d1fd6.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1005_body_1.png",
+      "size": 5969,
+      "sha256": "508f310b53b9de9315f1dfa0ef405487a8a91a1a7043abd6fd08f00902cc4877",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/55eb8d61-1b8a-4224-910c-ed9ee74cec09.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3153",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/55eb8d61-1b8a-4224-910c-ed9ee74cec09.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1304_1003_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/5627ed1e-2964-414f-890d-b61887f3597d.png?v=1791273777866",
       "size": 38588,
@@ -14992,6 +15467,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/583409ec-901b-4ccb-9fe4-6c8763df5b8a.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1006_body_2.png",
+      "size": 23626,
+      "sha256": "4fcb2eacd399ace5868a005185014fac2a0816687f2a22375467c868d7350e81",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/583fbc85-3c5a-4a70-9b1d-6cceec356119.png?v=1796035042097",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3215",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/583fbc85-3c5a-4a70-9b1d-6cceec356119.png"
     },
     {
       "path": "assets/角色/身体分层/role_1103_1001_body_2.png",
@@ -15391,6 +15885,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/5bbf6d7e-f5a9-4c2e-9f76-111e006e2dbe.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1001_body_3.png",
+      "size": 10258,
+      "sha256": "99ce450608b0ee4cb2e0d075b7c913d5be7fead9d9d1a454e610d6ea49b364c2",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/5bcf0eb9-8da6-42af-8946-112ef8c2c12d.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3134",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/5bcf0eb9-8da6-42af-8946-112ef8c2c12d.png"
     },
     {
       "path": "assets/角色/头部分层/role_1508_1006_head_2.png",
@@ -15925,6 +16438,25 @@
       "cdnPath": "character/5ffc3def-7883-4800-97a9-4fc2da7e32aa.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1003_head_2.png",
+      "size": 40262,
+      "sha256": "7791bf721441ca14a67ef90247a39e3ae09997f3836279efa9b2ed66ed588d80",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/60103292-1d71-4c2a-912f-f5713d63ccca.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3113",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/60103292-1d71-4c2a-912f-f5713d63ccca.png"
+    },
+    {
       "path": "assets/角色/完整图/role_1410_1001.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/60147dbf-90ca-4d6a-9cad-a65407f116d8.png?v=1791270698131",
       "size": 62757,
@@ -16037,6 +16569,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/6106b089-db63-4231-a9f1-600a75eae193.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1004.png",
+      "size": 66221,
+      "sha256": "5806bedcf7bd8682b0d99ecc0e752d1704f1cfe847a73fdb11e482b5e7faeb7c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/615d9362-8b89-4e49-9cea-a772716a7a32.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3195",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/615d9362-8b89-4e49-9cea-a772716a7a32.png"
     },
     {
       "path": "assets/角色/头部分层/role_1413_1002_head_1.png",
@@ -16474,6 +17025,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/6575a864-2a7d-4aa2-88d2-79c55c497d51.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1005.png",
+      "size": 33763,
+      "sha256": "349406cc0016ea6c059239a163bb83274c0f36de267b8a230e851ffd1d981ca8",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/657d03b9-5f63-44da-898b-ff67e55f43a4.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3153",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/657d03b9-5f63-44da-898b-ff67e55f43a4.png"
     },
     {
       "path": "assets/角色/头部分层/role_1505_1002_head_1.png",
@@ -17198,6 +17768,25 @@
       "cdnPath": "character/6a999ce1-996e-4e63-beed-300792a79f0a.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1003_head_1.png",
+      "size": 41849,
+      "sha256": "6598843b29bf36b3e4e225999a1357bc6022c432a7ce5c79699cad40016632ea",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/6aa670da-5bcd-4a0d-80d5-86c8f2d43261.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3113",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/6aa670da-5bcd-4a0d-80d5-86c8f2d43261.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1206_1004_body_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/6b53754e-56aa-45de-ab0e-8f418c141885.png?v=1791963340816",
       "size": 13275,
@@ -17329,6 +17918,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/6b9da746-107f-47d7-97dd-06931593134e.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1002_body_3.png",
+      "size": 14320,
+      "sha256": "6c8f3954c5b01cfaa9fafbc56abc0198011f3a02a59965b828d2c120a1927674",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/6ba60a72-4d2f-43de-b73b-3f4e7c4e1b9b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3125",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/6ba60a72-4d2f-43de-b73b-3f4e7c4e1b9b.png"
     },
     {
       "path": "assets/角色/头部分层/role_1311_1002_head_1.png",
@@ -17766,6 +18374,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/7012baa7-e265-403a-a601-5a264d5b1c39.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1006_head_1.png",
+      "size": 64499,
+      "sha256": "cddb060de0f790d2b21c5eb6093cea4d7a0e65b19d04efce7673df52d858ee36",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/703b8729-e3f5-4cfb-8828-518cd0d18ee5.png?v=1796035226408",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3210",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/703b8729-e3f5-4cfb-8828-518cd0d18ee5.png"
     },
     {
       "path": "assets/角色/身体分层/role_1305_1004_body_1.png",
@@ -18452,6 +19079,25 @@
       "cdnPath": "character/7615e84e-b177-4850-b94a-68f0f998bc15.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1006_body_1.png",
+      "size": 21448,
+      "sha256": "c8e682c8c510dbe8f36d9412df84efa554ade65669c324b567d3435db35ed975",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/7620573b-a531-4934-9899-e138fe9a58e1.png?v=1796035042097",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3215",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/7620573b-a531-4934-9899-e138fe9a58e1.png"
+    },
+    {
       "path": "assets/角色/完整图/role_1412_1002.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/762716e4-d23e-40aa-8e86-5df1c2c1f873.png?v=1791272944536",
       "size": 55439,
@@ -18908,6 +19554,25 @@
       "cdnPath": "character/79cd8f54-6fad-4e6d-a664-9d4c7fd01a2c.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1001_body_3.png",
+      "size": 9375,
+      "sha256": "ca72f13068c98f4d8e068d3f3105efbd71686fd0b0c8ce7b5d898ebabdf65339",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/79fa31cb-5309-4f65-981e-0f6a8f4c28cd.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3133",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/79fa31cb-5309-4f65-981e-0f6a8f4c28cd.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1202_1001_body_3.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/7a237f8d-f4d6-41d8-8620-50b9712acf2a.png?v=1791270691361",
       "size": 10583,
@@ -19269,6 +19934,25 @@
       "cdnPath": "character/7cb7e7e8-e66d-47db-b81b-14a7bafb6198.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1003_body_2.png",
+      "size": 12137,
+      "sha256": "b2f00a6a91f51ec87c1f6a1ace64033ec09e0108c4490bebe130b5662c412ac5",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/7cb8b2cb-f80b-4bd0-bbce-b4aad1925079.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3107",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/7cb8b2cb-f80b-4bd0-bbce-b4aad1925079.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1306_1001_body_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/7cd9c88f-d1a6-42ce-823e-a4b431e95a5b.png?v=1791270694812",
       "size": 9981,
@@ -19345,6 +20029,25 @@
       "cdnPath": "character/7d9505fd-7403-4829-b496-13be71649868.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1512_1005_head_1.png",
+      "size": 32496,
+      "sha256": "9db7176f20bc2e46e8b21ad0aabfed9661dbd5e1ec276f7e080b1523cdd9762c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/7dac22be-b174-4dae-ac03-1651305b9c7e.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3153",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/7dac22be-b174-4dae-ac03-1651305b9c7e.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1302_1005_head_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/7de271cf-cdcd-47b3-b1c9-b99c81f86958.png?v=1791275558085",
       "size": 18742,
@@ -19419,6 +20122,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/7eb9c499-16ed-4a41-99cb-01afbfdb0b50.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1003_body_2.png",
+      "size": 11489,
+      "sha256": "961f26768814da362ffaf7e3fcc1b89a3103b9fe3710fd2e03c87eae3ca630eb",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/7ecb5db6-8ef7-47a2-966c-6377956abe26.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3113",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/7ecb5db6-8ef7-47a2-966c-6377956abe26.png"
     },
     {
       "path": "assets/角色/身体分层/role_1205_1003_body_1.png",
@@ -20124,6 +20846,25 @@
       "cdnPath": "character/836d2039-cae9-4ed2-bda5-c9f20428a1f3.png"
     },
     {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
+      "size": 39528,
+      "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9",
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/8385898e-73fc-4bbb-a174-e5cce229af60.png?v=1793950288911",
+      "dimensions": [
+        560,
+        560
+      ],
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "2773",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/8385898e-73fc-4bbb-a174-e5cce229af60.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1505_1006_body_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/83aff348-d8cb-4622-a5ac-bdb943ce0c87.png?v=1790136109822",
       "size": 11402,
@@ -20276,6 +21017,25 @@
       "cdnPath": "character/849f5285-016b-4077-9dd4-9442382378bf.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1001_body_2.png",
+      "size": 10668,
+      "sha256": "fc6bf572c5450f1ed80f452e3fc5673538e5fdf05981feeaeac60b6149e7ab27",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/84a38488-cd88-4fd7-b7ed-fa7e6f07e84b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3134",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/84a38488-cd88-4fd7-b7ed-fa7e6f07e84b.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1306_1002_head_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/84f13a5c-3114-408b-8444-f931bcff1f58.png?v=1791272943701",
       "size": 53601,
@@ -20293,6 +21053,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/84f13a5c-3114-408b-8444-f931bcff1f58.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1001_head_1.png",
+      "size": 41971,
+      "sha256": "568c241f5c6044a977ad9d8fb93c132c903f9af2cc449bd3db53ae8f76ef6f78",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/84f9c4e1-7c0d-4464-8d16-794a1c07355b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3134",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/84f9c4e1-7c0d-4464-8d16-794a1c07355b.png"
     },
     {
       "path": "assets/角色/身体分层/role_1206_1006_body_3.png",
@@ -20654,6 +21433,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/8808f48a-18b4-4a3b-a387-f6434a522631.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1004_head_2.png",
+      "size": 56290,
+      "sha256": "b67b9418d7dd60528239f5986c2d3eecaeb1f43a283127fe3975585a0af07954",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/880ecb60-4179-4cbf-8a61-59e65352ae30.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3195",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/880ecb60-4179-4cbf-8a61-59e65352ae30.png"
     },
     {
       "path": "assets/角色/身体分层/role_1306_1002_body_3.png",
@@ -22290,6 +23088,25 @@
       "cdnPath": "character/954abb93-4828-414e-943a-2e04088a6b01.png"
     },
     {
+      "path": "assets/角色/完整图/role_1312_1004.png",
+      "size": 62998,
+      "sha256": "0ba3af9f865f17e79ee6517eca0fe6a796e2a56596409f923f911dbb65f7d74d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/955f8a1a-0ad4-4368-9988-c3001982ba7d.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3201",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/955f8a1a-0ad4-4368-9988-c3001982ba7d.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1509_1003_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/95605ae2-d9df-45cb-8a44-0904a20edd3e.png?v=1791273782815",
       "size": 43238,
@@ -23126,6 +23943,44 @@
       "cdnPath": "character/9b756d64-e6c4-4f00-a4a1-662db083bac3.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1004_body_2.png",
+      "size": 15216,
+      "sha256": "1c77e723d664ba066ea5bc5276659c8f47078dccc1b5e480dfeeff8b1686cd5f",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/9b7e2b5d-436d-4ec5-878b-76c5048f9e56.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3201",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/9b7e2b5d-436d-4ec5-878b-76c5048f9e56.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1001_body_1.png",
+      "size": 8795,
+      "sha256": "56f8e6dcb87c38b50ef56acb61edb54b054948a4b9109fa4ce76998f9a74b47c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/9b7eb476-d849-4dda-9741-f60e6fed010d.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3133",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/9b7eb476-d849-4dda-9741-f60e6fed010d.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1412_1003_body_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/9bbdf144-84e6-43a0-8b8e-4855900a6f2b.png?v=1791273781833",
       "size": 12442,
@@ -23677,6 +24532,25 @@
       "cdnPath": "character/9fe14728-8984-49e1-9eda-cc01e4bec275.png"
     },
     {
+      "path": "assets/角色/完整图/role_1512_1006.png",
+      "size": 91478,
+      "sha256": "336473f6a77936db5c164bdfaf10f3a6ec01e17079316291cd327961bf69df13",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/a049b58b-2f89-4095-8ad7-949a2786f269.png?v=1796035042097",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3215",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/a049b58b-2f89-4095-8ad7-949a2786f269.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1505_1005_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/a09d4f8c-73e8-4e09-ae15-bd50a1461478.png?v=1791275562460",
       "size": 24625,
@@ -24152,6 +25026,25 @@
       "cdnPath": "character/a476eb6f-32ce-4381-be8f-23af76fa7229.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1512_1003_head_2.png",
+      "size": 40580,
+      "sha256": "7e6c2bb24b3ab3a8362a771eb476eaeb9649b19665bd25418e33c53cc5c67221",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/a47da85e-d1aa-4a87-b036-071359bff503.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3107",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/a47da85e-d1aa-4a87-b036-071359bff503.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1311_1004_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/a49eda57-c90d-4d75-9497-9b43e31c07dd.png?v=1791439708360",
       "size": 48019,
@@ -24283,6 +25176,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/a523c329-6496-4b84-a6b0-4fac2a6dc4d3.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1004_body_3.png",
+      "size": 44889,
+      "sha256": "3acc7334731b50f5de7185342bc0da590df1f6e64752b0a580b2781f0618d365",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/a542ced1-d1d2-4675-aa3f-43a2572150b3.png?v=1795686145278",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3201",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/a542ced1-d1d2-4675-aa3f-43a2572150b3.png"
     },
     {
       "path": "assets/角色/头部分层/role_1502_1001_head_1.png",
@@ -24473,6 +25385,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/a72048c2-cf1d-4afa-a634-80e14c45d09d.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1006_body_2.png",
+      "size": 24605,
+      "sha256": "507d8134e2b54b0f053a5ce49f3da0ae180c6c7f01a26c6bf6e7a9a1e96a746e",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/a722c917-ea02-44a2-8aee-90f838ce2053.png?v=1796035226408",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3210",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/a722c917-ea02-44a2-8aee-90f838ce2053.png"
     },
     {
       "path": "assets/角色/身体分层/role_1412_1006_body_1.png",
@@ -24874,6 +25805,25 @@
       "cdnPath": "character/aa2a938e-37d4-4a56-bd03-392e33479c83.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1512_1004_head_1.png",
+      "size": 56915,
+      "sha256": "7bce214b00ec31ab260967ba5f01d5dfe3dd894a67f2bfa2b8f57c439e353dc0",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/aa401caa-350c-4b74-9bee-b6b692f79507.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3195",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/aa401caa-350c-4b74-9bee-b6b692f79507.png"
+    },
+    {
       "path": "assets/角色/完整图/role_1302_1003.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/aa472125-4725-4a8c-8e75-dfc183db22b2.png?v=1791274316994",
       "size": 43195,
@@ -25235,6 +26185,25 @@
       "cdnPath": "character/acb36155-b3a0-4b1b-8956-48172b0beac0.png"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1001_head_1.png",
+      "size": 48348,
+      "sha256": "abc2974411c35b0c73a578367d05dad3411e600c1b8dd3f83021135add16e667",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/ad369502-d5fa-4576-ab08-07ee01741311.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3133",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/ad369502-d5fa-4576-ab08-07ee01741311.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1607_1004_body_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/ad69517f-b37e-4a5b-985d-7cbea1d296f3.png?v=1791439715596",
       "size": 13315,
@@ -25501,6 +26470,25 @@
       "cdnPath": "character/af823dc7-1b60-4cbc-b962-f51203b4103f.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1004_body_1.png",
+      "size": 14851,
+      "sha256": "f626b7d5cc8455fa432f7226d3f038d14b61f7c78a6769761512ad0db10bfde7",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/afae729c-4f86-4764-a319-1019c2bc431b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3201",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/afae729c-4f86-4764-a319-1019c2bc431b.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1501_1004_head_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/afe2d04d-5fef-4896-a489-c4a823846f76.png?v=1791439712046",
       "size": 37230,
@@ -25575,6 +26563,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/b0056a3e-569d-4150-9f60-4d0a6982de17.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1006_body_3.png",
+      "size": 23188,
+      "sha256": "4988b69d5c7df168020b100a9d48b35702b4862dfc4f6728b7c827da7c44c905",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/b0433c4b-447c-4a2e-8a3d-dca0701a5e46.png?v=1796035226408",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3210",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/b0433c4b-447c-4a2e-8a3d-dca0701a5e46.png"
     },
     {
       "path": "assets/角色/完整图/role_1507_1006.png",
@@ -25689,6 +26696,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/b0edf06f-8281-4768-a53c-13f5b3ba2ab8.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1002.png",
+      "size": 190591,
+      "sha256": "6c9e7bb0d89463b84848429f62f5c385a678e93abe8bc08c882ee32e5b21e51b",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/b115a363-a430-4998-b095-735fbe08051f.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3119",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/b115a363-a430-4998-b095-735fbe08051f.png"
     },
     {
       "path": "assets/角色/头部分层/role_1607_1004_head_2.png",
@@ -25841,6 +26867,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/b2abdcab-59ce-4378-870e-e1ee1320471b.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1001_head_2.png",
+      "size": 48332,
+      "sha256": "42d2503087adc225f1e8d6278fc6226dd9727b50cb3ca867395f0f8ee05ac289",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/b2b9a00d-989a-4ecf-8c54-6372f3fe61db.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3133",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/b2b9a00d-989a-4ecf-8c54-6372f3fe61db.png"
     },
     {
       "path": "assets/角色/头部分层/role_1411_1002_head_1.png",
@@ -26202,6 +27247,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/b5692711-ad86-4da4-84dc-6c2ef95e835a.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1006.png",
+      "size": 77648,
+      "sha256": "ec834aaf6889da5c39b43f3d2a0074a6feac5c9a40225253f44855be24e7cc34",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/b5c03fb2-50de-43d4-8b57-4e8a9b73062f.png?v=1796035226408",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3210",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/b5c03fb2-50de-43d4-8b57-4e8a9b73062f.png"
     },
     {
       "path": "assets/角色/身体分层/role_1108_1002_body_2.png",
@@ -27097,6 +28161,25 @@
       "cdnPath": "character/bbc768c3-65e0-4a4a-831b-7e4590753f95.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1002_body_1.png",
+      "size": 14692,
+      "sha256": "82ee636139341c4e4a9c9184c674f687de9e1c741a1ef3dd61f8a129909a1a29",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/bbda7f97-c775-4ffb-bd04-bd8effdb95be.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3125",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/bbda7f97-c775-4ffb-bd04-bd8effdb95be.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1205_1004_head_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/bc247cf1-cf4f-4b29-b3cb-fb0022c43b7f.png?v=1791439704833",
       "size": 52733,
@@ -27152,6 +28235,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/bc8e1b97-ec07-4653-b75c-49e2498f6824.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1003.png",
+      "size": 47831,
+      "sha256": "40a3d3527e21068665373c8dfe1457a25bba093b4de09a4e25972d37fc74edef",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/bce7e0e2-0720-435f-a8ef-3c574496046b.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3107",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/bce7e0e2-0720-435f-a8ef-3c574496046b.png"
     },
     {
       "path": "assets/角色/身体分层/role_1607_1002_body_3.png",
@@ -27969,6 +29071,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/c36d0754-6800-432e-a4cd-370f31f1c6d7.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1002_body_1.png",
+      "size": 15511,
+      "sha256": "8b9ff57d3d51574e5a501e66aa904763772c9c59d90389e4044a45260184fe41",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/c3d5367d-6d4c-451a-83bf-ef07abc0f96c.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3119",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/c3d5367d-6d4c-451a-83bf-ef07abc0f96c.png"
     },
     {
       "path": "assets/角色/身体分层/role_1506_1003_body_1.png",
@@ -29130,6 +30251,25 @@
       "cdnPath": "character/cd605971-3617-4eea-863c-d90859771ff6.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1002_body_2.png",
+      "size": 14336,
+      "sha256": "58716eb859f45ebd52820592470238ef6184dc39a533ae77de682e0080577dd2",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/cd91c3fc-9fc0-4875-b86d-3a84e4556188.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3125",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/cd91c3fc-9fc0-4875-b86d-3a84e4556188.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1301_1002_body_2.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/cdaeebf9-ef68-485e-b121-2849bd40cb3f.png?v=1791272890921",
       "size": 6802,
@@ -29187,6 +30327,25 @@
       "cdnPath": "character/cde1bdef-e3f2-4181-96d7-314cad972657.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1001_body_1.png",
+      "size": 10697,
+      "sha256": "fc9e19570466e04e8fcf7e0b1c29404e365a03ca295e07e94451f1ee3666e32a",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/cde7883b-c11a-4d72-baf4-56cba5b06052.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3134",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/cde7883b-c11a-4d72-baf4-56cba5b06052.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1304_1001_body_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/cdf5cec9-9cf2-45ed-ab17-3e1c43be09ef.png?v=1791270694812",
       "size": 11624,
@@ -29223,6 +30382,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/ce0d1b6c-1521-43b6-9d6a-47d259a4bf4b.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1003_body_1.png",
+      "size": 10696,
+      "sha256": "0c8f776c186379deb51eeb9bbf36bc9d9005d7678aab376a0cc4e49b7f7cec3d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/ce38520b-3b54-4750-a879-42e8c937bdc8.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3113",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/ce38520b-3b54-4750-a879-42e8c937bdc8.png"
     },
     {
       "path": "assets/角色/身体分层/role_1413_1001_body_1.png",
@@ -30251,6 +31429,25 @@
       "cdnPath": "character/d6913599-89d4-4a45-a917-dba9dcd074cd.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1003_body_1.png",
+      "size": 11397,
+      "sha256": "604c49c7c3c2610ecadecd1f15dd420ccd0ce4039cc7af7835a6296430896b84",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/d69b6d87-729f-45c9-aae6-fc6b0423ed67.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3107",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/d69b6d87-729f-45c9-aae6-fc6b0423ed67.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1607_1003_body_3.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/d7040bdb-beb7-4990-a577-12193e4b08a4.png?v=1791273784492",
       "size": 10271,
@@ -30268,6 +31465,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/d7040bdb-beb7-4990-a577-12193e4b08a4.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1005_head_2.png",
+      "size": 34495,
+      "sha256": "3626c224ecf3e02264b729d675a0d6e1c116541bcd37c14038559d6cece5553c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/d70fbb8c-a359-4136-82eb-3708b3d578d1.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3153",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/d70fbb8c-a359-4136-82eb-3708b3d578d1.png"
     },
     {
       "path": "assets/角色/头部分层/role_1607_1001_head_1.png",
@@ -30534,6 +31750,63 @@
       ],
       "status": "ok",
       "cdnPath": "character/d940eb67-d2f2-4196-a991-21ccc5bfc664.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1005_body_3.png",
+      "size": 6380,
+      "sha256": "bfdfef975f9973260e688acccfa30d31065e5d1ff8f363a4f1c65a3bba76c987",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/d9851ac9-6d47-44e5-b529-0df1c960d0e0.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3147",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/d9851ac9-6d47-44e5-b529-0df1c960d0e0.png"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1005_body_2.png",
+      "size": 6551,
+      "sha256": "035ede4012013a2521a26b035182a42c377005029a21c92dd2ef6479f9a79d5c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/d9a6cb67-b747-47be-9c59-9e80333daafc.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3153",
+          "field": "body2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/d9a6cb67-b747-47be-9c59-9e80333daafc.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1002_head_1.png",
+      "size": 181669,
+      "sha256": "5eeaaded0ed2e5428d1b0b5fb2328c5ee2bfdcf0d4a911275ed9bf8afa97b402",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/d9f9d4fc-bfcd-450b-aa7a-e602c0e0a92a.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3125",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/d9f9d4fc-bfcd-450b-aa7a-e602c0e0a92a.png"
     },
     {
       "path": "assets/角色/头部分层/role_1501_1002_head_2.png",
@@ -31047,6 +32320,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/ddfdfee8-1e2a-46c4-b362-f39e5d831f81.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1001.png",
+      "size": 51922,
+      "sha256": "4908413a8351ea94e69e687bc06fa0c50fa73a5dc34a12e49b310da9a7d74018",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/de1c0774-13c1-4db5-8b17-4c7d11038569.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3133",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/de1c0774-13c1-4db5-8b17-4c7d11038569.png"
     },
     {
       "path": "assets/角色/身体分层/role_1506_1001_body_3.png",
@@ -31885,6 +33177,25 @@
       "cdnPath": "character/e49dd380-b35f-4dc8-9a2d-002adb18b62c.png"
     },
     {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
+      "size": 40238,
+      "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf",
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png?v=1793950288911",
+      "dimensions": [
+        560,
+        560
+      ],
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "2773",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1211_1004_body_3.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/e4d1e25c-40b4-464d-8e18-59b2393bf475.png?v=1791439707293",
       "size": 12749,
@@ -32453,6 +33764,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/e94cc775-7500-42ab-929a-51a6f255c36c.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1005_head_1.png",
+      "size": 36109,
+      "sha256": "c4810fdf3d6eeb27ae2473a21fafa5ffe07918d21b92acb9c439a2da01231571",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/e98bca89-8f2b-4ea4-8c6e-52e3f5fef55f.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3147",
+          "field": "head1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/e98bca89-8f2b-4ea4-8c6e-52e3f5fef55f.png"
     },
     {
       "path": "assets/角色/头部分层/role_1204_1001_head_1.png",
@@ -33158,6 +34488,25 @@
       "cdnPath": "character/f002a04c-6682-4678-a213-364caef2fa9d.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1004_body_1.png",
+      "size": 17722,
+      "sha256": "3563f350a52239c81043d400446918b5a832e8387f3bf423429ce4c10a3a9610",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/f01ce48a-80d0-4988-a499-d58828e5fccc.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3195",
+          "field": "body1.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/f01ce48a-80d0-4988-a499-d58828e5fccc.png"
+    },
+    {
       "path": "assets/角色/头部分层/role_1501_1005_head_1.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/f05fdf90-4590-4ca2-b598-f91dcbbab5a1.png?v=1791275561408",
       "size": 12684,
@@ -33384,6 +34733,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/f25426f5-d7cb-4ad6-a3b1-0bc49380ac2c.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1005.png",
+      "size": 36455,
+      "sha256": "0a3d0a7ee712d22bc5c68a5c23121364ba3b08298676a3e28574e9bae2337d12",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/f27f9ab5-4d43-4903-b09c-d4727661c461.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3147",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/f27f9ab5-4d43-4903-b09c-d4727661c461.png"
     },
     {
       "path": "assets/角色/身体分层/role_1304_1004_body_3.png",
@@ -33956,6 +35324,25 @@
       "cdnPath": "character/f840fb2d-7789-4b52-a252-b4e7c2904277.png"
     },
     {
+      "path": "assets/角色/身体分层/role_1512_1002_body_3.png",
+      "size": 15437,
+      "sha256": "88c230b4007150760ec83289d9346421bb2a8ca5fbcabc44a108a4626f273dff",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/f859c4ff-448b-4d40-8098-b66e2a35e1aa.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3119",
+          "field": "body3.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/f859c4ff-448b-4d40-8098-b66e2a35e1aa.png"
+    },
+    {
       "path": "assets/角色/身体分层/role_1508_1001_body_3.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character/f86c1a24-7792-401d-8615-a0ea4128b887.png?v=1791270701289",
       "size": 10758,
@@ -34258,6 +35645,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/fab1901e-4811-4d00-8b3a-f0408fbbccfa.png"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1002.png",
+      "size": 185312,
+      "sha256": "c0e511b38de75881bd67be5e5fa486f7a27db7c706cd244ae6822dc117a29694",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/face6102-41d3-4f7c-947c-b5ca1dd4ecbe.png",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3125",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/face6102-41d3-4f7c-947c-b5ca1dd4ecbe.png"
     },
     {
       "path": "assets/角色/身体分层/role_1205_1003_body_3.png",
@@ -34619,6 +36025,25 @@
       ],
       "status": "ok",
       "cdnPath": "character/fe1667ba-78b3-4e82-a46e-b04711d253f8.png"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1006_head_2.png",
+      "size": 74181,
+      "sha256": "6b3b8083e246386cc85db77984e4b46fa3801d796ef0c1be5a08de49c60789ac",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character/fe2dbc8b-697b-48ee-a268-3bff0d3215c1.png?v=1796035042097",
+      "references": [
+        {
+          "type": "character_skin",
+          "assetId": "3215",
+          "field": "head2.url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character/fe2dbc8b-697b-48ee-a268-3bff0d3215c1.png"
     },
     {
       "path": "assets/角色/身体分层/role_1206_1001_body_1.png",
@@ -35324,6 +36749,25 @@
       "cdnPath": "character_atlas/1b249fae-917e-4d11-8849-dc691c57aa17.png"
     },
     {
+      "path": "assets/角色/图鉴图/role_1512_1006.png",
+      "size": 59616,
+      "sha256": "748e51436541068a9a4f24b69de89eafb113408c88e9dc8db368ce5430e47c7b",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/1c8c96c9-265a-4fa3-a99f-1cf8c6fd5fc6.png?v=1796036587551",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3221",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/1c8c96c9-265a-4fa3-a99f-1cf8c6fd5fc6.png"
+    },
+    {
       "path": "assets/角色/图鉴图/role_1407_1006.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/1d243869-0118-465f-9b5e-2dcf28a7f838.png?v=1791770668576",
       "size": 40773,
@@ -35759,6 +37203,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/3a2b9f8b-96a7-40cf-9f89-fa93a7ef7fea.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1003.png",
+      "size": 47835,
+      "sha256": "9349b6bc1ac9b5a9f7d31cac4ba6614e237c28b4a6baa7622dfbdd5ebc39f91e",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/3a3017cb-21cc-479d-a410-5e3fa4b01c75.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3103",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/3a3017cb-21cc-479d-a410-5e3fa4b01c75.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1608_1001.png",
@@ -37091,6 +38554,44 @@
       "cdnPath": "character_atlas/85a16e35-6f84-42d7-ae94-569fbc0ddf68.png"
     },
     {
+      "path": "assets/角色/图鉴图/role_1312_1004.png",
+      "size": 62977,
+      "sha256": "8d7cf2ffbddd0452932b1d691200e9d3e8528a23b0a209525598fb215ad681e9",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/860717f6-2a7e-45e7-8032-3d2acbc0945c.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3206",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/860717f6-2a7e-45e7-8032-3d2acbc0945c.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1004.png",
+      "size": 66224,
+      "sha256": "8ac069e19d2736f1480f674dc581cc978e751d2cca2851396ae20a7968d75278",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/865b15a5-6020-499c-a31b-4c4299031bf9.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3207",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/865b15a5-6020-499c-a31b-4c4299031bf9.png"
+    },
+    {
       "path": "assets/角色/图鉴图/role_1603_1006.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/87db8bda-e730-4a5d-ad06-d2167cdb8718.png",
       "size": 47763,
@@ -37127,6 +38628,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/88003d22-23c6-43ad-8824-c24ae896a9be.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1005.png",
+      "size": 39858,
+      "sha256": "6aac083b89f24d6e07729a1158ed9344a048cea75aa47b568ff8c50b5fb89a25",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/891973b8-1a64-458b-9499-e66f170c5593.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3157",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/891973b8-1a64-458b-9499-e66f170c5593.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1302_1005.png",
@@ -37203,6 +38723,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/8b72020e-54d7-405f-ad0c-69774d2c0101.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1005.png",
+      "size": 47195,
+      "sha256": "9cb5bc2931308af22d0192fa8182e29bbba16977d98e6e2b92dcc50a4f69c00a",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/8b865e90-a6a7-4057-afcc-bc5530e00e46.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3156",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/8b865e90-a6a7-4057-afcc-bc5530e00e46.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1412_1002.png",
@@ -37585,6 +39124,25 @@
       "cdnPath": "character_atlas/99326df5-55c3-41db-8973-570cea439c27.png"
     },
     {
+      "path": "assets/角色/图鉴图/role_1312_1001.png",
+      "size": 51851,
+      "sha256": "fbf4276c3194f4fb1fa75db4eec5c628984c14a09ed829facec43daabfad619b",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/9b2e8cb0-6280-479d-8cff-933f20ee0a27.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3130",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/9b2e8cb0-6280-479d-8cff-933f20ee0a27.png"
+    },
+    {
       "path": "assets/角色/图鉴图/role_1207_1004.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/9b93ab58-3ace-4cb4-b243-6efe80b44cc9.png?v=1791274793453",
       "size": 62088,
@@ -37773,6 +39331,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/a2510799-da5f-4e3d-9d1f-32bd6e46cb88.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1002.png",
+      "size": 176216,
+      "sha256": "8b0551681de5d5e788ce70a3f1061d062be16994b9acfe82ba70eebd1ec19b6e",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/a26c4d42-1d43-4129-9f4c-b578b60897bb.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3128",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/a26c4d42-1d43-4129-9f4c-b578b60897bb.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1510_1002.png",
@@ -38193,6 +39770,25 @@
       "cdnPath": "character_atlas/b6dc2e22-cd2f-4829-bdb1-a89cf7987f1b.png"
     },
     {
+      "path": "assets/角色/图鉴图/role_1512_1002.png",
+      "size": 181527,
+      "sha256": "d227d2c5d727e5d96442489c08691159f609a8bc89d0267f628638da1c1ff7cc",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/b6e43ebb-89e3-4e83-ab86-96c286c6d59b.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3129",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/b6e43ebb-89e3-4e83-ab86-96c286c6d59b.png"
+    },
+    {
       "path": "assets/角色/图鉴图/role_1203_1002.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/b73d5eb0-f901-4d9c-a04e-7abb3cb4949c.png?v=1791272093024",
       "size": 46311,
@@ -38267,6 +39863,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/b95477b7-50cd-47af-a569-267f4544561a.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1001.png",
+      "size": 46807,
+      "sha256": "4445a29b550439760ea4b77b9d81e1a65f09ed48d9c1784bf71a28b14979c113",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/ba1ce930-329a-4dc5-9566-082f4a66cab2.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3131",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/ba1ce930-329a-4dc5-9566-082f4a66cab2.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1205_1006.png",
@@ -38514,6 +40129,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/c4b5cf3b-6253-4beb-82d6-d51b671acb40.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1003.png",
+      "size": 43717,
+      "sha256": "6de5d31b2bbe2823ca68697882defb580fb5d5d16a5d5b6f89fd4e02ee3beda7",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/c523b501-79ed-4815-a5b2-9df3fa5ff685.png",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3102",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/c523b501-79ed-4815-a5b2-9df3fa5ff685.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1507_1007.png",
@@ -38951,6 +40585,25 @@
       ],
       "status": "ok",
       "cdnPath": "character_atlas/d87616bc-3a26-49e7-b44e-1e4dcb8cbc96.png"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1006.png",
+      "size": 54411,
+      "sha256": "28f06ef7f0ebdcaa807f15a8c361f3d57da618db452fd470f3ad92b86a1919c3",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/character_atlas/d9f3ebf4-e46a-4607-bce8-7b33fecf030e.png?v=1796036587551",
+      "references": [
+        {
+          "type": "character_skin_atlas",
+          "assetId": "3220",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "character_atlas/d9f3ebf4-e46a-4607-bce8-7b33fecf030e.png"
     },
     {
       "path": "assets/角色/图鉴图/role_1210_1002.png",
@@ -40074,6 +41727,25 @@
       "cdnPath": "emote/059a68e0-6e81-4997-bc20-750127458c14.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_angry.png",
+      "size": 52171,
+      "sha256": "e2502dd46a13ca21449af7ebc158c658b651e333e05c5cbef21978cbed06375d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/066f1ff5-7a02-46f2-a716-b9d6ae83f11c.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3178",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/066f1ff5-7a02-46f2-a716-b9d6ae83f11c.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1102_triumph.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/06df5534-cd26-4464-aa67-5b0942951005.png?v=1791278512377",
       "size": 43039,
@@ -40872,6 +42544,25 @@
       "cdnPath": "emote/1da66ec8-c2e1-4b35-b85d-52182f6f301c.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_idle.png",
+      "size": 49655,
+      "sha256": "3309e915124987b548e5b00cfb14c3905a41f279299c21df02b5fa2f5f2a4e76",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/1dcb51f7-8ebc-451e-aef0-cfa618541150.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3158",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/1dcb51f7-8ebc-451e-aef0-cfa618541150.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1208_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/1eafec26-fe6d-4157-a02d-d6b10d075ed5.png?v=1791278251506",
       "size": 40979,
@@ -41307,6 +42998,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/2a273f6f-8507-4db7-9d16-726f406fc206.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_pain.png",
+      "size": 50904,
+      "sha256": "2b2c96dde78c476bbbe0304562b0c74bad4345170e3ba9d4e2614a89a977cf07",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/2a510975-c968-4870-ad2a-b51bc429606a.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3167",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/2a510975-c968-4870-ad2a-b51bc429606a.png"
     },
     {
       "path": "assets/表情/素材图/emote_1209_pain.png",
@@ -42411,6 +44121,25 @@
       "cdnPath": "emote/41f61b1e-ad12-4110-b9c0-5454af004284.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_stunned.png",
+      "size": 49443,
+      "sha256": "4dd927c5f530a87697f5da0d9e2a011b72fd69e96a16c25e28a1fd9a92fbc542",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/43312c7b-a045-4d2f-a5a8-b86ecc041ca8.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3165",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/43312c7b-a045-4d2f-a5a8-b86ecc041ca8.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1208_idle.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/43e3b862-4544-4f99-b0c3-194d1182856d.png?v=1791277796118",
       "size": 39799,
@@ -42542,6 +44271,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/46841acf-dbe1-4e82-90f2-42115a2bc3fb.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_threaten.png",
+      "size": 51059,
+      "sha256": "0e6bb40760147c80b23ab9a1caf1c0af9d3009ea0f4fa5a16dc7f99d662cc0b0",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/46dd6eb0-7101-4a22-8ff5-bf5631eb3e9d.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3180",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/46dd6eb0-7101-4a22-8ff5-bf5631eb3e9d.png"
     },
     {
       "path": "assets/表情/素材图/emote_1601_pain.png",
@@ -43893,6 +45641,25 @@
       "cdnPath": "emote/69650c98-194e-482e-9d45-09f29030ec8a.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_triumph.png",
+      "size": 50146,
+      "sha256": "e64b4372a1ab8e8a951ce1c0666f5be8f8e2c0d057a8b43892c9c3cf7a66868d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/69a5a00a-8925-45e8-b58c-fd3b77e7ccf7.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3190",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/69a5a00a-8925-45e8-b58c-fd3b77e7ccf7.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1302_surprised.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/69ab9408-4034-4203-94df-e8d466eee5ae.png?v=1791278252583",
       "size": 42367,
@@ -44634,6 +46401,25 @@
       "cdnPath": "emote/7ae0d818-3725-4798-9cf0-e48a177f6f27.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_happy.png",
+      "size": 51303,
+      "sha256": "807ac987956f2db2923c88309f267d45315f399c639fe1f9f5838bc42623cc69",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/7aeaa088-acdc-4532-9caf-676f074b6eb3.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3163",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/7aeaa088-acdc-4532-9caf-676f074b6eb3.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1501_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/7b1b5012-1d7f-4abf-82c3-0630a0c46f38.png?v=1791278254907",
       "size": 32510,
@@ -45090,6 +46876,25 @@
       "cdnPath": "emote/861632d8-40a6-4561-8cad-fb87b18e2a7d.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_effort.png",
+      "size": 51394,
+      "sha256": "7dca8dab14fb09d4effb9e953e942ceaaaf1010517ab976062268a47ef8f101b",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/861913c8-3102-4d82-a487-051f46a5b130.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3166",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/861913c8-3102-4d82-a487-051f46a5b130.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1610_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/874a9496-3c68-4c9c-a8f0-1b28b9814ecd.png?v=1791278258209",
       "size": 38676,
@@ -45164,6 +46969,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/8886493f-861c-480c-b8b6-af204f7fe56f.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_effort.png",
+      "size": 52500,
+      "sha256": "37c1123871b7db7771251ff8357f18ce9967e52824c806afeb02b930036524c3",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/888b2949-f7e3-4c9c-a18b-6e08a6ff09e7.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3161",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/888b2949-f7e3-4c9c-a18b-6e08a6ff09e7.png"
     },
     {
       "path": "assets/表情/素材图/emote_1207_angry.png",
@@ -45392,6 +47216,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/8d122e8f-09a9-4804-90ab-a13de0abb737.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_stunned.png",
+      "size": 51929,
+      "sha256": "f7803c48f305e3c6db6ed92009889f85f64787ac10f49868dabd46b08564b249",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/8d969acb-be67-4ced-902d-57577fad9d5c.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3159",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/8d969acb-be67-4ced-902d-57577fad9d5c.png"
     },
     {
       "path": "assets/表情/素材图/emote_1109_effort.png",
@@ -45753,6 +47596,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/9a2ef0c9-f0fc-4266-82db-5469eed124e0.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_threaten.png",
+      "size": 52148,
+      "sha256": "b639496baea4c0c8d260af015e4b879f5335c3a220df9dabf38a69f1c678a276",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/9b365de2-7777-4496-8431-70332bc426be.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3183",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/9b365de2-7777-4496-8431-70332bc426be.png"
     },
     {
       "path": "assets/表情/素材图/emote_1603_surprised.png",
@@ -47465,6 +49327,25 @@
       "cdnPath": "emote/cb4f06f9-fc2e-443c-8048-bd8f6ccf7703.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_surprised.png",
+      "size": 52453,
+      "sha256": "6345eab132d7d34c11f8c3222fe46e6bfebeecaf36535f9eb581deb72e713ee5",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/cb8ec64b-dfe7-4d43-b746-a4888d408ce3.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3181",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/cb8ec64b-dfe7-4d43-b746-a4888d408ce3.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1411_triumph.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/cd606ee1-7f43-4176-a2ab-a4ded5260033.png?v=1791278513652",
       "size": 48786,
@@ -48054,6 +49935,25 @@
       "cdnPath": "emote/e40559df-b877-4978-b9e6-c83ca473cf78.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_surprised.png",
+      "size": 50565,
+      "sha256": "af431f46295d5f2f7fc3d549f38f84f61b8f4ccc086b11dcd98ffd1809a3484c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/e4e48c0b-4696-4ff6-86c3-298f0bc11f18.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3179",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/e4e48c0b-4696-4ff6-86c3-298f0bc11f18.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1206_threaten.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/e4f0caf7-59e5-49da-bbe8-c69bc291ca0a.png?v=1791278251506",
       "size": 41527,
@@ -48168,6 +50068,25 @@
       "cdnPath": "emote/e6a129f2-be7c-4332-afd9-a4da6cb63f44.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_pain.png",
+      "size": 49035,
+      "sha256": "7821208c434c505b4e66c43b4969d71ea92021538348292c3851a1017b216afb",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/e7d906af-0ffd-4075-bee9-40a967ab2c50.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3162",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/e7d906af-0ffd-4075-bee9-40a967ab2c50.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1409_idle.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/e8e2a27a-d23f-4655-9721-58ad872f8843.png?v=1791277801891",
       "size": 46369,
@@ -48242,6 +50161,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/ea8f5df8-b164-4bc2-b88a-2380ae7eb691.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_angry.png",
+      "size": 52582,
+      "sha256": "c965d404b913016851c90000f78496da51494a614b318e1e1b66fbc872c6a333",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/eaa39f92-3ad6-40b7-a865-a7da5fce50c5.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3182",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/eaa39f92-3ad6-40b7-a865-a7da5fce50c5.png"
     },
     {
       "path": "assets/表情/素材图/emote_1209_angry.png",
@@ -48413,6 +50351,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/eeccc01a-d226-43a2-ac62-576f85ee0a6a.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_happy.png",
+      "size": 51757,
+      "sha256": "3a49f7bf4f13e2ca823b31f075eebd19db7f921f3fe3111eba56c3809f803301",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/ef068ee1-066a-4886-85af-7adb523b0779.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3160",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/ef068ee1-066a-4886-85af-7adb523b0779.png"
     },
     {
       "path": "assets/表情/素材图/emote_1403_threaten.png",
@@ -48757,6 +50714,25 @@
       "cdnPath": "emote/f69d7e78-7104-46f4-a005-28fece3ac4c3.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_idle.png",
+      "size": 52350,
+      "sha256": "feda0629f30854e44cd2b25ef9c46068498ed8cc87906a4454106df6f6f5e60d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/f6c89cbc-7f1f-4571-9a39-a6751d877dc3.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3164",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/f6c89cbc-7f1f-4571-9a39-a6751d877dc3.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1502_stunned.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote/f6d46107-4c15-438d-ad18-e235493fb3ee.png?v=1791277802928",
       "size": 35017,
@@ -48831,6 +50807,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote/f74cc158-9b0b-4cfb-8044-cf737e10fcd2.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_triumph.png",
+      "size": 53510,
+      "sha256": "c48e9247a0f80ebbe1eab95019219a01c8527eca5f6088464d9cdc6b2471f2dc",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote/f74ef516-020f-4f1a-97eb-012ba5bed8a5.png",
+      "references": [
+        {
+          "type": "emote",
+          "assetId": "3191",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote/f74ef516-020f-4f1a-97eb-012ba5bed8a5.png"
     },
     {
       "path": "assets/表情/素材图/emote_1207_threaten.png",
@@ -49441,6 +51436,25 @@
       "cdnPath": "emote_atlas/024e5df5-7cb6-41e1-881d-fafdd1d3029a.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_surprised.png",
+      "size": 52453,
+      "sha256": "6345eab132d7d34c11f8c3222fe46e6bfebeecaf36535f9eb581deb72e713ee5",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/026ddf0d-4227-4516-b521-fc9fc70700bd.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3184",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/026ddf0d-4227-4516-b521-fc9fc70700bd.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1109_threaten.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/02d05109-ff0f-41e1-a63f-035734311419.png?v=1791278365784",
       "size": 38862,
@@ -49745,6 +51759,25 @@
       "cdnPath": "emote_atlas/0a3bf95c-fd2e-4267-ac0a-22ddd31e2f87.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_angry.png",
+      "size": 52171,
+      "sha256": "e2502dd46a13ca21449af7ebc158c658b651e333e05c5cbef21978cbed06375d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/0ae1a2d4-7ea6-4a85-a5cc-a325a6482ccf.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3187",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/0ae1a2d4-7ea6-4a85-a5cc-a325a6482ccf.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1413_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/0ae300ac-2e9b-49db-9ac5-b86acedd9873.png?v=1791278370055",
       "size": 46614,
@@ -49819,6 +51852,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/0da6f277-b16d-4f56-8bbd-77a7e546636c.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_idle.png",
+      "size": 49655,
+      "sha256": "3309e915124987b548e5b00cfb14c3905a41f279299c21df02b5fa2f5f2a4e76",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/0dd1ff32-8dec-43ec-951b-7977cb31d9a2.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3168",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/0dd1ff32-8dec-43ec-951b-7977cb31d9a2.png"
     },
     {
       "path": "assets/表情/素材图/emote_1301_idle.png",
@@ -50486,6 +52538,25 @@
       "cdnPath": "emote_atlas/1ec99b0c-98d5-4bd3-9754-aa9805963e35.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_effort.png",
+      "size": 52500,
+      "sha256": "37c1123871b7db7771251ff8357f18ce9967e52824c806afeb02b930036524c3",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/216b83af-1f46-46c8-af98-3bea457ad994.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3171",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/216b83af-1f46-46c8-af98-3bea457ad994.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1108_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/219c554f-cb6a-4e11-8bb0-f9226cbf157a.png?v=1791278364660",
       "size": 34236,
@@ -50923,6 +52994,25 @@
       "cdnPath": "emote_atlas/2cac3285-6c50-4309-be01-d7d9f56158b2.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_effort.png",
+      "size": 51394,
+      "sha256": "7dca8dab14fb09d4effb9e953e942ceaaaf1010517ab976062268a47ef8f101b",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/2dd2e385-ee3f-416b-a7de-5ed431cd187f.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3176",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/2dd2e385-ee3f-416b-a7de-5ed431cd187f.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1103_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/2e853770-8e9c-4313-9e3c-6efdb950d193.png?v=1791278364660",
       "size": 42845,
@@ -50978,6 +53068,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/2f87266c-2b60-480b-a19c-df54ae8c6ba2.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_triumph.png",
+      "size": 50146,
+      "sha256": "e64b4372a1ab8e8a951ce1c0666f5be8f8e2c0d057a8b43892c9c3cf7a66868d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/301d566e-3df0-4f2c-9fe9-239471babb7c.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3192",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/301d566e-3df0-4f2c-9fe9-239471babb7c.png"
     },
     {
       "path": "assets/表情/素材图/emote_1307_pain.png",
@@ -51531,6 +53640,25 @@
       "cdnPath": "emote_atlas/3ce96863-0690-44a5-b861-4f13c0d1a734.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_threaten.png",
+      "size": 52148,
+      "sha256": "b639496baea4c0c8d260af015e4b879f5335c3a220df9dabf38a69f1c678a276",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/3d7dbdf1-6091-41c3-aca7-9b4935c60a99.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3186",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/3d7dbdf1-6091-41c3-aca7-9b4935c60a99.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1109_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/3e0f09d7-fffa-4486-b726-e67022d0c735.png?v=1791278365784",
       "size": 38035,
@@ -51947,6 +54075,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/4dd185b7-ffd2-4557-83a0-fb526f217a75.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_threaten.png",
+      "size": 51059,
+      "sha256": "0e6bb40760147c80b23ab9a1caf1c0af9d3009ea0f4fa5a16dc7f99d662cc0b0",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/4dd5a40d-f252-4a61-ad59-c979aa4e6f49.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3189",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/4dd5a40d-f252-4a61-ad59-c979aa4e6f49.png"
     },
     {
       "path": "assets/表情/素材图/emote_1105_surprised.png",
@@ -52614,6 +54761,25 @@
       "cdnPath": "emote_atlas/5efb8657-4b4f-4eb8-acdf-0302854095dc.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_surprised.png",
+      "size": 50565,
+      "sha256": "af431f46295d5f2f7fc3d549f38f84f61b8f4ccc086b11dcd98ffd1809a3484c",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/5f1c4897-f245-4c4d-9a45-be0f9be52b1d.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3188",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/5f1c4897-f245-4c4d-9a45-be0f9be52b1d.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1606_threaten.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/5f2b547e-53d1-40a8-abc5-49783478d5ff.png?v=1791278372138",
       "size": 48525,
@@ -52745,6 +54911,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/60c2a0a0-d3d0-48ea-aed5-75a7d83d3f64.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_happy.png",
+      "size": 51303,
+      "sha256": "807ac987956f2db2923c88309f267d45315f399c639fe1f9f5838bc42623cc69",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/631d193e-5764-48f2-8ed9-12a57ea1fa2a.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3173",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/631d193e-5764-48f2-8ed9-12a57ea1fa2a.png"
     },
     {
       "path": "assets/表情/素材图/emote_1509_pain.png",
@@ -53220,6 +55405,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/714d3cee-db70-4cd6-8ac5-c676e15bed57.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_happy.png",
+      "size": 51757,
+      "sha256": "3a49f7bf4f13e2ca823b31f075eebd19db7f921f3fe3111eba56c3809f803301",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/716910f9-33f6-4654-a679-48fda8825457.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3170",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/716910f9-33f6-4654-a679-48fda8825457.png"
     },
     {
       "path": "assets/表情/素材图/emote_1601_stunned.png",
@@ -53811,6 +56015,25 @@
       "cdnPath": "emote_atlas/82ad3b45-dedc-4216-9e0f-e52278d41743.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_stunned.png",
+      "size": 49443,
+      "sha256": "4dd927c5f530a87697f5da0d9e2a011b72fd69e96a16c25e28a1fd9a92fbc542",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/83798078-3786-4b33-9e5c-50631ed3b8a7.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3175",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/83798078-3786-4b33-9e5c-50631ed3b8a7.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1202_angry.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/83f6fad9-a27e-4f88-91f1-c2e92050dace.png?v=1791278365784",
       "size": 43019,
@@ -54381,6 +56604,25 @@
       "cdnPath": "emote_atlas/933d9bd9-f859-4551-a5fa-594300895ca8.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_stunned.png",
+      "size": 51929,
+      "sha256": "f7803c48f305e3c6db6ed92009889f85f64787ac10f49868dabd46b08564b249",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/95cd3f15-36ba-4fdb-99f0-c6fe2c380ad9.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3169",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/95cd3f15-36ba-4fdb-99f0-c6fe2c380ad9.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1507_pain.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/962f4a9c-25ff-4865-ae43-82a1a34e5559.png?v=1791277968539",
       "size": 39393,
@@ -54818,6 +57060,25 @@
       "cdnPath": "emote_atlas/a343ec9d-2165-4ae1-a481-2430f6c3eaaf.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_pain.png",
+      "size": 49035,
+      "sha256": "7821208c434c505b4e66c43b4969d71ea92021538348292c3851a1017b216afb",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/a3a9fe77-61f6-4edf-a760-ac37e7f31a1b.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3172",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/a3a9fe77-61f6-4edf-a760-ac37e7f31a1b.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1109_pain.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/a3d56db8-30e1-4de8-a922-1c0797b4ebdd.png?v=1791277957885",
       "size": 37549,
@@ -54892,6 +57153,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/a5e2664e-a393-44bf-9c93-78ce71677047.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_angry.png",
+      "size": 52582,
+      "sha256": "c965d404b913016851c90000f78496da51494a614b318e1e1b66fbc872c6a333",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/a61c4cf1-ee28-4bc9-9edc-2553e80eb108.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3185",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/a61c4cf1-ee28-4bc9-9edc-2553e80eb108.png"
     },
     {
       "path": "assets/表情/素材图/emote_1412_stunned.png",
@@ -58333,6 +60613,25 @@
       "cdnPath": "emote_atlas/f30944b8-ce5a-4ecf-8166-cbfa9b638f54.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_triumph.png",
+      "size": 53510,
+      "sha256": "c48e9247a0f80ebbe1eab95019219a01c8527eca5f6088464d9cdc6b2471f2dc",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/f44d0e2d-9f6e-4c6d-8f2c-ad8d38cea30e.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3193",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/f44d0e2d-9f6e-4c6d-8f2c-ad8d38cea30e.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1210_happy.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/f4b7f2a2-7c5d-4d74-bda9-4d677e0fdb55.png?v=1791277960109",
       "size": 41987,
@@ -58656,6 +60955,25 @@
       "cdnPath": "emote_atlas/fc037663-dab3-4824-840f-0d957bcd902c.png"
     },
     {
+      "path": "assets/表情/素材图/emote_1512_pain.png",
+      "size": 50904,
+      "sha256": "2b2c96dde78c476bbbe0304562b0c74bad4345170e3ba9d4e2614a89a977cf07",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/fc444843-6779-4412-b659-be3d2033a80b.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3177",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/fc444843-6779-4412-b659-be3d2033a80b.png"
+    },
+    {
       "path": "assets/表情/素材图/emote_1501_surprised.png",
       "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/fc5c129f-43c5-4e60-8dec-2039b87b2497.png?v=1791278370055",
       "size": 31868,
@@ -58692,6 +61010,25 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/fc7b51c3-bb15-4704-b0fa-4d202853ae6e.png"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_idle.png",
+      "size": 52350,
+      "sha256": "feda0629f30854e44cd2b25ef9c46068498ed8cc87906a4454106df6f6f5e60d",
+      "dimensions": [
+        560,
+        560
+      ],
+      "url": "https://mc-wuwatappo.kurogames-global.com/emote_atlas/fc94da4c-188f-44ac-94e2-a104796201bb.png",
+      "references": [
+        {
+          "type": "emote_atlas",
+          "assetId": "3174",
+          "field": "url"
+        }
+      ],
+      "status": "ok",
+      "cdnPath": "emote_atlas/fc94da4c-188f-44ac-94e2-a104796201bb.png"
     },
     {
       "path": "assets/表情/素材图/emote_1409_surprised.png",
@@ -58863,63 +61200,6 @@
       ],
       "status": "ok",
       "cdnPath": "emote_atlas/ffd0ae3a-3bd1-474a-98fa-053aa8686418.png"
-    },
-    {
-      "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
-      "size": 44478,
-      "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c",
-      "url": "https://mc-wuwatappo.kurogames-global.com/character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png?v=1793950288911",
-      "dimensions": [
-        560,
-        560
-      ],
-      "references": [
-        {
-          "type": "character_skin",
-          "assetId": "2773",
-          "field": "url"
-        }
-      ],
-      "status": "ok",
-      "cdnPath": "character/3b616ef9-9a7b-4bb1-bce3-e65322fbef8b.png"
-    },
-    {
-      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
-      "size": 40238,
-      "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf",
-      "url": "https://mc-wuwatappo.kurogames-global.com/character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png?v=1793950288911",
-      "dimensions": [
-        560,
-        560
-      ],
-      "references": [
-        {
-          "type": "character_skin",
-          "assetId": "2773",
-          "field": "head1.url"
-        }
-      ],
-      "status": "ok",
-      "cdnPath": "character/e4ba6aab-2bcd-45a1-bbbb-3f2d8d594117.png"
-    },
-    {
-      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
-      "size": 39528,
-      "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9",
-      "url": "https://mc-wuwatappo.kurogames-global.com/character/8385898e-73fc-4bbb-a174-e5cce229af60.png?v=1793950288911",
-      "dimensions": [
-        560,
-        560
-      ],
-      "references": [
-        {
-          "type": "character_skin",
-          "assetId": "2773",
-          "field": "head2.url"
-        }
-      ],
-      "status": "ok",
-      "cdnPath": "character/8385898e-73fc-4bbb-a174-e5cce229af60.png"
     }
   ]
 }

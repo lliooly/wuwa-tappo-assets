@@ -1,0 +1,411 @@
+{
+  "addedItems": [
+    {
+      "type": "character_skin",
+      "assetId": 3133,
+      "atlasAssetId": 3130,
+      "nameZh": "锁暝 · 经典",
+      "officialFilename": "role_1312_1001.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3125,
+      "atlasAssetId": 3128,
+      "nameZh": "锁暝 · 团团团团转",
+      "officialFilename": "role_1312_1002.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3113,
+      "atlasAssetId": 3102,
+      "nameZh": "锁暝 · ARE",
+      "officialFilename": "role_1312_1003.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3201,
+      "atlasAssetId": 3206,
+      "nameZh": "锁暝 · CHUBBY",
+      "officialFilename": "role_1312_1004.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3147,
+      "atlasAssetId": 3156,
+      "nameZh": "锁暝 · 像素",
+      "officialFilename": "role_1312_1005.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3210,
+      "atlasAssetId": 3220,
+      "nameZh": "锁暝 · Miratsu",
+      "officialFilename": "role_1312_1006.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3134,
+      "atlasAssetId": 3131,
+      "nameZh": "莉莉 · 经典",
+      "officialFilename": "role_1512_1001.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3119,
+      "atlasAssetId": 3129,
+      "nameZh": "莉莉 · 团团团团转",
+      "officialFilename": "role_1512_1002.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3107,
+      "atlasAssetId": 3103,
+      "nameZh": "莉莉 · ARE",
+      "officialFilename": "role_1512_1003.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3195,
+      "atlasAssetId": 3207,
+      "nameZh": "莉莉 · CHUBBY",
+      "officialFilename": "role_1512_1004.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3153,
+      "atlasAssetId": 3157,
+      "nameZh": "莉莉 · 像素",
+      "officialFilename": "role_1512_1005.png"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 3215,
+      "atlasAssetId": 3221,
+      "nameZh": "莉莉 · Miratsu",
+      "officialFilename": "role_1512_1006.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3178,
+      "atlasAssetId": 3187,
+      "nameZh": "锁暝 · 生气",
+      "officialFilename": "emote_1312_angry.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3166,
+      "atlasAssetId": 3176,
+      "nameZh": "锁暝 · 用力",
+      "officialFilename": "emote_1312_effort.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3163,
+      "atlasAssetId": 3173,
+      "nameZh": "锁暝 · 开心",
+      "officialFilename": "emote_1312_happy.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3158,
+      "atlasAssetId": 3168,
+      "nameZh": "锁暝 · 待机",
+      "officialFilename": "emote_1312_idle.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3162,
+      "atlasAssetId": 3172,
+      "nameZh": "锁暝 · 痛苦",
+      "officialFilename": "emote_1312_pain.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3165,
+      "atlasAssetId": 3175,
+      "nameZh": "锁暝 · 呆住",
+      "officialFilename": "emote_1312_stunned.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3179,
+      "atlasAssetId": 3188,
+      "nameZh": "锁暝 · 惊喜",
+      "officialFilename": "emote_1312_surprised.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3180,
+      "atlasAssetId": 3189,
+      "nameZh": "锁暝 · 威胁",
+      "officialFilename": "emote_1312_threaten.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3190,
+      "atlasAssetId": 3192,
+      "nameZh": "锁暝 · 得逞",
+      "officialFilename": "emote_1312_triumph.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3182,
+      "atlasAssetId": 3185,
+      "nameZh": "莉莉 · 生气",
+      "officialFilename": "emote_1512_angry.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3161,
+      "atlasAssetId": 3171,
+      "nameZh": "莉莉 · 用力",
+      "officialFilename": "emote_1512_effort.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3160,
+      "atlasAssetId": 3170,
+      "nameZh": "莉莉 · 开心",
+      "officialFilename": "emote_1512_happy.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3164,
+      "atlasAssetId": 3174,
+      "nameZh": "莉莉 · 待机",
+      "officialFilename": "emote_1512_idle.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3167,
+      "atlasAssetId": 3177,
+      "nameZh": "莉莉 · 痛苦",
+      "officialFilename": "emote_1512_pain.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3159,
+      "atlasAssetId": 3169,
+      "nameZh": "莉莉 · 呆住",
+      "officialFilename": "emote_1512_stunned.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3181,
+      "atlasAssetId": 3184,
+      "nameZh": "莉莉 · 惊喜",
+      "officialFilename": "emote_1512_surprised.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3183,
+      "atlasAssetId": 3186,
+      "nameZh": "莉莉 · 威胁",
+      "officialFilename": "emote_1512_threaten.png"
+    },
+    {
+      "type": "emote",
+      "assetId": 3191,
+      "atlasAssetId": 3193,
+      "nameZh": "莉莉 · 得逞",
+      "officialFilename": "emote_1512_triumph.png"
+    }
+  ],
+  "changedFiles": [],
+  "removedItems": [],
+  "addedFiles": [
+    "assets/角色/图鉴图/role_1312_1001.png",
+    "assets/角色/完整图/role_1312_1001.png",
+    "assets/角色/身体分层/role_1312_1001_body_1.png",
+    "assets/角色/身体分层/role_1312_1001_body_2.png",
+    "assets/角色/身体分层/role_1312_1001_body_3.png",
+    "assets/角色/头部分层/role_1312_1001_head_1.png",
+    "assets/角色/头部分层/role_1312_1001_head_2.png",
+    "assets/角色/图鉴图/role_1312_1002.png",
+    "assets/角色/完整图/role_1312_1002.png",
+    "assets/角色/身体分层/role_1312_1002_body_1.png",
+    "assets/角色/身体分层/role_1312_1002_body_2.png",
+    "assets/角色/身体分层/role_1312_1002_body_3.png",
+    "assets/角色/头部分层/role_1312_1002_head_1.png",
+    "assets/角色/头部分层/role_1312_1002_head_2.png",
+    "assets/角色/图鉴图/role_1312_1003.png",
+    "assets/角色/完整图/role_1312_1003.png",
+    "assets/角色/身体分层/role_1312_1003_body_1.png",
+    "assets/角色/身体分层/role_1312_1003_body_2.png",
+    "assets/角色/身体分层/role_1312_1003_body_3.png",
+    "assets/角色/头部分层/role_1312_1003_head_1.png",
+    "assets/角色/头部分层/role_1312_1003_head_2.png",
+    "assets/角色/图鉴图/role_1312_1004.png",
+    "assets/角色/完整图/role_1312_1004.png",
+    "assets/角色/身体分层/role_1312_1004_body_1.png",
+    "assets/角色/身体分层/role_1312_1004_body_2.png",
+    "assets/角色/身体分层/role_1312_1004_body_3.png",
+    "assets/角色/头部分层/role_1312_1004_head_1.png",
+    "assets/角色/头部分层/role_1312_1004_head_2.png",
+    "assets/角色/图鉴图/role_1312_1005.png",
+    "assets/角色/完整图/role_1312_1005.png",
+    "assets/角色/身体分层/role_1312_1005_body_1.png",
+    "assets/角色/身体分层/role_1312_1005_body_2.png",
+    "assets/角色/身体分层/role_1312_1005_body_3.png",
+    "assets/角色/头部分层/role_1312_1005_head_1.png",
+    "assets/角色/头部分层/role_1312_1005_head_2.png",
+    "assets/角色/图鉴图/role_1312_1006.png",
+    "assets/角色/完整图/role_1312_1006.png",
+    "assets/角色/身体分层/role_1312_1006_body_1.png",
+    "assets/角色/身体分层/role_1312_1006_body_2.png",
+    "assets/角色/身体分层/role_1312_1006_body_3.png",
+    "assets/角色/头部分层/role_1312_1006_head_1.png",
+    "assets/角色/头部分层/role_1312_1006_head_2.png",
+    "assets/角色/图鉴图/role_1512_1001.png",
+    "assets/角色/完整图/role_1512_1001.png",
+    "assets/角色/身体分层/role_1512_1001_body_1.png",
+    "assets/角色/身体分层/role_1512_1001_body_2.png",
+    "assets/角色/身体分层/role_1512_1001_body_3.png",
+    "assets/角色/头部分层/role_1512_1001_head_1.png",
+    "assets/角色/头部分层/role_1512_1001_head_2.png",
+    "assets/角色/图鉴图/role_1512_1002.png",
+    "assets/角色/完整图/role_1512_1002.png",
+    "assets/角色/身体分层/role_1512_1002_body_1.png",
+    "assets/角色/身体分层/role_1512_1002_body_2.png",
+    "assets/角色/身体分层/role_1512_1002_body_3.png",
+    "assets/角色/头部分层/role_1512_1002_head_1.png",
+    "assets/角色/头部分层/role_1512_1002_head_2.png",
+    "assets/角色/图鉴图/role_1512_1003.png",
+    "assets/角色/完整图/role_1512_1003.png",
+    "assets/角色/身体分层/role_1512_1003_body_1.png",
+    "assets/角色/身体分层/role_1512_1003_body_2.png",
+    "assets/角色/身体分层/role_1512_1003_body_3.png",
+    "assets/角色/头部分层/role_1512_1003_head_1.png",
+    "assets/角色/头部分层/role_1512_1003_head_2.png",
+    "assets/角色/图鉴图/role_1512_1004.png",
+    "assets/角色/完整图/role_1512_1004.png",
+    "assets/角色/身体分层/role_1512_1004_body_1.png",
+    "assets/角色/身体分层/role_1512_1004_body_2.png",
+    "assets/角色/身体分层/role_1512_1004_body_3.png",
+    "assets/角色/头部分层/role_1512_1004_head_1.png",
+    "assets/角色/头部分层/role_1512_1004_head_2.png",
+    "assets/角色/图鉴图/role_1512_1005.png",
+    "assets/角色/完整图/role_1512_1005.png",
+    "assets/角色/身体分层/role_1512_1005_body_1.png",
+    "assets/角色/身体分层/role_1512_1005_body_2.png",
+    "assets/角色/身体分层/role_1512_1005_body_3.png",
+    "assets/角色/头部分层/role_1512_1005_head_1.png",
+    "assets/角色/头部分层/role_1512_1005_head_2.png",
+    "assets/角色/图鉴图/role_1512_1006.png",
+    "assets/角色/完整图/role_1512_1006.png",
+    "assets/角色/身体分层/role_1512_1006_body_1.png",
+    "assets/角色/身体分层/role_1512_1006_body_2.png",
+    "assets/角色/身体分层/role_1512_1006_body_3.png",
+    "assets/角色/头部分层/role_1512_1006_head_1.png",
+    "assets/角色/头部分层/role_1512_1006_head_2.png",
+    "assets/表情/素材图/emote_1312_angry.png",
+    "assets/表情/素材图/emote_1312_effort.png",
+    "assets/表情/素材图/emote_1312_happy.png",
+    "assets/表情/素材图/emote_1312_idle.png",
+    "assets/表情/素材图/emote_1312_pain.png",
+    "assets/表情/素材图/emote_1312_stunned.png",
+    "assets/表情/素材图/emote_1312_surprised.png",
+    "assets/表情/素材图/emote_1312_threaten.png",
+    "assets/表情/素材图/emote_1312_triumph.png",
+    "assets/表情/素材图/emote_1512_angry.png",
+    "assets/表情/素材图/emote_1512_effort.png",
+    "assets/表情/素材图/emote_1512_happy.png",
+    "assets/表情/素材图/emote_1512_idle.png",
+    "assets/表情/素材图/emote_1512_pain.png",
+    "assets/表情/素材图/emote_1512_stunned.png",
+    "assets/表情/素材图/emote_1512_surprised.png",
+    "assets/表情/素材图/emote_1512_threaten.png",
+    "assets/表情/素材图/emote_1512_triumph.png",
+    "assets/界面/原版/installer/nsis-sidebar.bmp",
+    "assets/界面/登录SDK/版本/2026-12-01/logo.png"
+  ],
+  "catalogCount": 929,
+  "fileCount": 2899,
+  "aliasCount": 552,
+  "renamedItems": [
+    {
+      "type": "accessory",
+      "assetId": 1454,
+      "officialFilename": "accessory_1024.png",
+      "previous": "浮灵偶・海德",
+      "current": "浮灵偶・莱特"
+    },
+    {
+      "type": "accessory",
+      "assetId": 1456,
+      "officialFilename": "accessory_1026.png",
+      "previous": "浮灵偶・莱特",
+      "current": "浮灵偶・海德"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 872,
+      "officialFilename": "role_1102_1007.png",
+      "previous": "散华 · 服饰系列",
+      "current": "散华 · 叱妖诰"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 836,
+      "officialFilename": "role_1107_1007.png",
+      "previous": "珂莱塔 · 服饰系列",
+      "current": "珂莱塔 · 夏日旖旎"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 842,
+      "officialFilename": "role_1205_1007.png",
+      "previous": "长离 · 服饰系列",
+      "current": "长离 · 桂枝宁芙"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 848,
+      "officialFilename": "role_1209_1007.png",
+      "previous": "莫宁 · 服饰系列",
+      "current": "莫宁 · 呢绒梦"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 890,
+      "officialFilename": "role_1304_1007.png",
+      "previous": "今汐 · 服饰系列",
+      "current": "今汐 · 桃夭灼灼"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 878,
+      "officialFilename": "role_1501_1007.png",
+      "previous": "漂泊者（男） · 服饰系列",
+      "current": "漂泊者（男） · 星火永明（男）"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 884,
+      "officialFilename": "role_1502_1007.png",
+      "previous": "漂泊者（女） · 服饰系列",
+      "current": "漂泊者（女） · 星火永明（女）"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 854,
+      "officialFilename": "role_1507_1007.png",
+      "previous": "赞妮 · 服饰系列",
+      "current": "赞妮 · 城市午茶"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 860,
+      "officialFilename": "role_1508_1007.png",
+      "previous": "千咲 · 服饰系列",
+      "current": "千咲 · 蜜桃冰"
+    },
+    {
+      "type": "character_skin",
+      "assetId": 866,
+      "officialFilename": "role_1509_1007.png",
+      "previous": "琳奈 · 服饰系列",
+      "current": "琳奈 · 薄荷糖"
+    }
+  ]
+}

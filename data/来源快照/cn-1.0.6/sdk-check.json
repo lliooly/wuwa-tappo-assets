@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://pro-cdn-sdk.kurogame.com/pro/web-sdk/1.x/kr-sdk.js",
+    "sha256": "abbe369e9de8b7572e1124f2186bd68eaa1a7068cb642f1c2f9568ce03d2957f",
+    "size": 370669,
+    "unchanged": false
+  },
+  {
+    "url": "https://pro-cdn-sdk.kurogame.com/pro/web-sdk/1.x/style.css",
+    "sha256": "0593c8dbd7b59f32a091b1ac049f361ab8be7c6b6f54a8c965104b9f49796960",
+    "size": 42274,
+    "unchanged": false
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "clientVersion": "1.0.6",
+  "windowsMainSha256": "6bd0f9411dcbe44a54911a708cb2f792a5afa22c1a6f0f86d9ee10555074bd96",
+  "files": [
+    {
+      "path": "assets/界面/原版/installer/nsis-sidebar.bmp",
+      "size": 26494,
+      "sha256": "3ad2dc318056d0a2024af1804ea741146cfc18cc404649a44610cbf8b2056cf2",
+      "dimensions": [
+        164,
+        314
+      ],
+      "nameZh": "NSIS 安装器侧栏",
+      "origin": "NSIS LZMA 数据块 2（BMP 原始文件）"
+    }
+  ]
+}

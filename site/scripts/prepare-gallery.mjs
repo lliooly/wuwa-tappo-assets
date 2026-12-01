@@ -5,12 +5,14 @@ import { fileURLToPath } from 'node:url';
 const siteRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const repoRoot = resolve(siteRoot, '..');
 const readJson = async (path) => JSON.parse(await readFile(resolve(repoRoot, path), 'utf8'));
-const [catalog, inventory, aliasIndex, revision, bundled] = await Promise.all([
+const [catalog, inventory, aliasIndex, revision, bundled, bundled106, sdk106] = await Promise.all([
   readJson('data/catalog.json'),
   readJson('data/files.json'),
   readJson('data/aliases.json'),
   readJson('data/来源快照/delta-cn-1.0.5.json'),
   readJson('data/来源快照/bundled-images-cn-1.0.5.json'),
+  readJson('data/来源快照/bundled-images-cn-1.0.6.json'),
+  readJson('data/来源快照/cn-1.0.6/sdk-images.json'),
 ]);
 
 const definitions = [
@@ -34,6 +36,10 @@ const indexedPaths = new Set();
 const revisionsByCurrent = new Map(revision.changes.map(change => [change.current.path, change]));
 const revisionsByPrevious = new Map(revision.changes.map(change => [change.previous.path, change]));
 const bundledByPath = new Map(bundled.files.map(file => [file.path, file]));
+const additionsByPath = new Map([
+  ...bundled106.files.map(file => [file.path, { ...file, group: bundled106.clientVersion }]),
+  ...sdk106.images.filter(file => file.path.includes('/版本/')).map(file => [file.path, { ...file, nameZh: '登录 SDK 标识（2026-12-01）', group: '登录SDK' }]),
+]);
 let nextId = 0;
 
 function add(category, entry) {
@@ -73,14 +79,15 @@ for (const file of inventory.files) {
   if (!definition) continue;
   const historical = revisionsByPrevious.get(file.path);
   const component = bundledByPath.get(file.path);
-  const group = historical ? '历史版本' : component ? bundled.clientVersion : definition.id === 'font' ? '字体' : parts[2];
+  const addition = additionsByPath.get(file.path);
+  const group = historical ? '历史版本' : component ? bundled.clientVersion : addition ? addition.group : definition.id === 'font' ? '字体' : parts[2];
   add(byId[definition.id], {
     group,
-    name: historical ? revision.nameZh : component ? '移除表情／房间成员' : basename(file.path),
+    name: historical ? revision.nameZh : component ? '移除表情／房间成员' : addition ? addition.nameZh : basename(file.path),
     filename: basename(file.path),
     path: file.path,
-    dimensions: historical?.previous.dimensions ?? component?.dimensions ?? null,
-    search: historical ? revision.officialFilename : component ? bundled.clientVersion : '',
+    dimensions: historical?.previous.dimensions ?? component?.dimensions ?? addition?.dimensions ?? null,
+    search: historical ? revision.officialFilename : component ? bundled.clientVersion : addition ? '1.0.6 2026-12-01' : '',
     related: historical ? [{ label: '当前版本', path: historical.current.path }] : [],
   });
 }

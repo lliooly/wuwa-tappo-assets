@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256",
-  "fileCount": 2795,
+  "fileCount": 2899,
   "files": [
     {
       "path": "assets/图标/Windows原生/app.ico",
@@ -316,6 +316,11 @@
       "path": "assets/界面/原版/installer/language-chevron.png",
       "size": 302,
       "sha256": "40ef4d3ff1efdc87a0d9f0e30a80c899d4caf717291c6705f2abf11256e61f79"
+    },
+    {
+      "path": "assets/界面/原版/installer/nsis-sidebar.bmp",
+      "size": 26494,
+      "sha256": "3ad2dc318056d0a2024af1804ea741146cfc18cc404649a44610cbf8b2056cf2"
     },
     {
       "path": "assets/界面/原版/installer/slogan-de.png",
@@ -643,11 +648,6 @@
       "sha256": "3160bb3d705368b5a291a681491b49388d6fb72baac41c5ce066aa0722a28165"
     },
     {
-      "path": "assets/界面/原版/版本/1.0.5/preview-emote-remove.png",
-      "size": 998,
-      "sha256": "7805ecfd3f2d25f6235d178d1186ccfc50f9fa266b2120ba31a4d11b122e8faf"
-    },
-    {
       "path": "assets/界面/原版/preview-main-mask.png",
       "size": 3982,
       "sha256": "867cd67d6b5e866be29442b350209149ebbb362e6c99eb3354690c495ccce37b"
@@ -898,6 +898,11 @@
       "sha256": "8e807707f121816cbd019f3693ada2b90acf89bb5fa0b37cfb5fdc92178e247a"
     },
     {
+      "path": "assets/界面/原版/版本/1.0.5/preview-emote-remove.png",
+      "size": 998,
+      "sha256": "7805ecfd3f2d25f6235d178d1186ccfc50f9fa266b2120ba31a4d11b122e8faf"
+    },
+    {
       "path": "assets/界面/登录SDK/arrow.svg",
       "size": 368,
       "sha256": "d48ed37c1383087e4d4f6113e4f14773dad51a3010c15d6181bd9ef1c1a963e1"
@@ -961,6 +966,11 @@
       "path": "assets/界面/登录SDK/mainBgM.svg",
       "size": 4170,
       "sha256": "8187030cc6c842b92e9501c2ca2fc9a1043bc80fe1a87e3ee1f08d379e7159f2"
+    },
+    {
+      "path": "assets/界面/登录SDK/版本/2026-12-01/logo.png",
+      "size": 10973,
+      "sha256": "281ce203466bf1108ebd4f097f2e014604ce618c8074b3eeeb75cc23a960107f"
     },
     {
       "path": "assets/表情/素材图/emote_1102_angry.png",
@@ -2223,6 +2233,51 @@
       "sha256": "36220bc9efc01049067a864672cec31cc7d015d79a8974ed5f384911d672edeb"
     },
     {
+      "path": "assets/表情/素材图/emote_1312_angry.png",
+      "size": 52171,
+      "sha256": "e2502dd46a13ca21449af7ebc158c658b651e333e05c5cbef21978cbed06375d"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_effort.png",
+      "size": 51394,
+      "sha256": "7dca8dab14fb09d4effb9e953e942ceaaaf1010517ab976062268a47ef8f101b"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_happy.png",
+      "size": 51303,
+      "sha256": "807ac987956f2db2923c88309f267d45315f399c639fe1f9f5838bc42623cc69"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_idle.png",
+      "size": 49655,
+      "sha256": "3309e915124987b548e5b00cfb14c3905a41f279299c21df02b5fa2f5f2a4e76"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_pain.png",
+      "size": 49035,
+      "sha256": "7821208c434c505b4e66c43b4969d71ea92021538348292c3851a1017b216afb"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_stunned.png",
+      "size": 49443,
+      "sha256": "4dd927c5f530a87697f5da0d9e2a011b72fd69e96a16c25e28a1fd9a92fbc542"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_surprised.png",
+      "size": 50565,
+      "sha256": "af431f46295d5f2f7fc3d549f38f84f61b8f4ccc086b11dcd98ffd1809a3484c"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_threaten.png",
+      "size": 51059,
+      "sha256": "0e6bb40760147c80b23ab9a1caf1c0af9d3009ea0f4fa5a16dc7f99d662cc0b0"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1312_triumph.png",
+      "size": 50146,
+      "sha256": "e64b4372a1ab8e8a951ce1c0666f5be8f8e2c0d057a8b43892c9c3cf7a66868d"
+    },
+    {
       "path": "assets/表情/素材图/emote_1402_angry.png",
       "size": 44057,
       "sha256": "8e937889559269205bd859d8b1f5cc53f58c9b722475f72b75d4762528c74689"
@@ -3121,6 +3176,51 @@
       "path": "assets/表情/素材图/emote_1510_triumph.png",
       "size": 40922,
       "sha256": "d1393ac008da9a69b866c2a82300b0843621177436c4efcf95d76e821f4d40b9"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_angry.png",
+      "size": 52582,
+      "sha256": "c965d404b913016851c90000f78496da51494a614b318e1e1b66fbc872c6a333"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_effort.png",
+      "size": 52500,
+      "sha256": "37c1123871b7db7771251ff8357f18ce9967e52824c806afeb02b930036524c3"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_happy.png",
+      "size": 51757,
+      "sha256": "3a49f7bf4f13e2ca823b31f075eebd19db7f921f3fe3111eba56c3809f803301"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_idle.png",
+      "size": 52350,
+      "sha256": "feda0629f30854e44cd2b25ef9c46068498ed8cc87906a4454106df6f6f5e60d"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_pain.png",
+      "size": 50904,
+      "sha256": "2b2c96dde78c476bbbe0304562b0c74bad4345170e3ba9d4e2614a89a977cf07"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_stunned.png",
+      "size": 51929,
+      "sha256": "f7803c48f305e3c6db6ed92009889f85f64787ac10f49868dabd46b08564b249"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_surprised.png",
+      "size": 52453,
+      "sha256": "6345eab132d7d34c11f8c3222fe46e6bfebeecaf36535f9eb581deb72e713ee5"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_threaten.png",
+      "size": 52148,
+      "sha256": "b639496baea4c0c8d260af015e4b879f5335c3a220df9dabf38a69f1c678a276"
+    },
+    {
+      "path": "assets/表情/素材图/emote_1512_triumph.png",
+      "size": 53510,
+      "sha256": "c48e9247a0f80ebbe1eab95019219a01c8527eca5f6088464d9cdc6b2471f2dc"
     },
     {
       "path": "assets/表情/素材图/emote_1601_angry.png",
@@ -4143,6 +4243,36 @@
       "sha256": "6f973481621f26b167b667953f800e529b558ffd69abde6f4574271756ea5937"
     },
     {
+      "path": "assets/角色/图鉴图/role_1312_1001.png",
+      "size": 51851,
+      "sha256": "fbf4276c3194f4fb1fa75db4eec5c628984c14a09ed829facec43daabfad619b"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1002.png",
+      "size": 176216,
+      "sha256": "8b0551681de5d5e788ce70a3f1061d062be16994b9acfe82ba70eebd1ec19b6e"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1003.png",
+      "size": 43717,
+      "sha256": "6de5d31b2bbe2823ca68697882defb580fb5d5d16a5d5b6f89fd4e02ee3beda7"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1004.png",
+      "size": 62977,
+      "sha256": "8d7cf2ffbddd0452932b1d691200e9d3e8528a23b0a209525598fb215ad681e9"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1005.png",
+      "size": 47195,
+      "sha256": "9cb5bc2931308af22d0192fa8182e29bbba16977d98e6e2b92dcc50a4f69c00a"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1312_1006.png",
+      "size": 54411,
+      "sha256": "28f06ef7f0ebdcaa807f15a8c361f3d57da618db452fd470f3ad92b86a1919c3"
+    },
+    {
       "path": "assets/角色/图鉴图/role_1402_1001.png",
       "size": 46567,
       "sha256": "9c85282180bdb1a98c4abef414a5f467369ad1b0b345f02f07b85df9a4c2c27a"
@@ -4651,6 +4781,36 @@
       "path": "assets/角色/图鉴图/role_1510_1006.png",
       "size": 32670,
       "sha256": "fa8bf6c31df6e1389d65da169d3a6410ae25aca5f1e6650d7e2f20c296bb50e2"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1001.png",
+      "size": 46807,
+      "sha256": "4445a29b550439760ea4b77b9d81e1a65f09ed48d9c1784bf71a28b14979c113"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1002.png",
+      "size": 181527,
+      "sha256": "d227d2c5d727e5d96442489c08691159f609a8bc89d0267f628638da1c1ff7cc"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1003.png",
+      "size": 47835,
+      "sha256": "9349b6bc1ac9b5a9f7d31cac4ba6614e237c28b4a6baa7622dfbdd5ebc39f91e"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1004.png",
+      "size": 66224,
+      "sha256": "8ac069e19d2736f1480f674dc581cc978e751d2cca2851396ae20a7968d75278"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1005.png",
+      "size": 39858,
+      "sha256": "6aac083b89f24d6e07729a1158ed9344a048cea75aa47b568ff8c50b5fb89a25"
+    },
+    {
+      "path": "assets/角色/图鉴图/role_1512_1006.png",
+      "size": 59616,
+      "sha256": "748e51436541068a9a4f24b69de89eafb113408c88e9dc8db368ce5430e47c7b"
     },
     {
       "path": "assets/角色/图鉴图/role_1601_1001.png",
@@ -6073,6 +6233,66 @@
       "sha256": "728cb5e84297c6a9469b5a04909b2f72cbf8565db57dcdee8baa759a5fedbcd0"
     },
     {
+      "path": "assets/角色/头部分层/role_1312_1001_head_1.png",
+      "size": 48348,
+      "sha256": "abc2974411c35b0c73a578367d05dad3411e600c1b8dd3f83021135add16e667"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1001_head_2.png",
+      "size": 48332,
+      "sha256": "42d2503087adc225f1e8d6278fc6226dd9727b50cb3ca867395f0f8ee05ac289"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1002_head_1.png",
+      "size": 181669,
+      "sha256": "5eeaaded0ed2e5428d1b0b5fb2328c5ee2bfdcf0d4a911275ed9bf8afa97b402"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1002_head_2.png",
+      "size": 175814,
+      "sha256": "d2680657881cd5786d3583bfe5e9ab3e057544fe3cf9850acc927ccfeddcd93d"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1003_head_1.png",
+      "size": 41849,
+      "sha256": "6598843b29bf36b3e4e225999a1357bc6022c432a7ce5c79699cad40016632ea"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1003_head_2.png",
+      "size": 40262,
+      "sha256": "7791bf721441ca14a67ef90247a39e3ae09997f3836279efa9b2ed66ed588d80"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1004_head_1.png",
+      "size": 54695,
+      "sha256": "4734ba73efea4c00a548b3a8945d115091022af99d1ecef30740f0079f36ba1d"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1004_head_2.png",
+      "size": 54269,
+      "sha256": "f4be43f6ea907b5a5b88c51cfa14fd1cfc79d7c73b61aa2ea17a20813a04cf82"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1005_head_1.png",
+      "size": 36109,
+      "sha256": "c4810fdf3d6eeb27ae2473a21fafa5ffe07918d21b92acb9c439a2da01231571"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1005_head_2.png",
+      "size": 37203,
+      "sha256": "1a7849cfcad43c4381b687b52b6633eddb25178f962088566f1da0b58b4e0e50"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1006_head_1.png",
+      "size": 64499,
+      "sha256": "cddb060de0f790d2b21c5eb6093cea4d7a0e65b19d04efce7673df52d858ee36"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1312_1006_head_2.png",
+      "size": 62265,
+      "sha256": "0dc6c06db92e5860e8aab3b30af53d1d1a94e757c8754cbc157fe072d9f63967"
+    },
+    {
       "path": "assets/角色/头部分层/role_1402_1001_head_1.png",
       "size": 41616,
       "sha256": "36c5ed3b0dfea7e4602064161ebd3b2b071cb65fa459b00c936c8223350d0592"
@@ -7093,6 +7313,66 @@
       "sha256": "0e08401199d6fed8e31f08413d80e013c92ab8b5427673930e9345a50793ddd6"
     },
     {
+      "path": "assets/角色/头部分层/role_1512_1001_head_1.png",
+      "size": 41971,
+      "sha256": "568c241f5c6044a977ad9d8fb93c132c903f9af2cc449bd3db53ae8f76ef6f78"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1001_head_2.png",
+      "size": 41938,
+      "sha256": "847f56519c09c3e6965d899c69a15ff543f046b55bf771f7a12af3b8a6669430"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1002_head_1.png",
+      "size": 188761,
+      "sha256": "73b262ff572e239d717e6b082910e04daf0ae345a7967a0b3e987d42283b3b63"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1002_head_2.png",
+      "size": 182836,
+      "sha256": "db55a131f34fb5d5ef81d71170424fd98366cde3971a498ba04aa828ac3a2c33"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1003_head_1.png",
+      "size": 42419,
+      "sha256": "3516d882364aa9dd2668b598a347413c5385be3924259121937aa7fb627391ef"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1003_head_2.png",
+      "size": 40580,
+      "sha256": "7e6c2bb24b3ab3a8362a771eb476eaeb9649b19665bd25418e33c53cc5c67221"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1004_head_1.png",
+      "size": 56915,
+      "sha256": "7bce214b00ec31ab260967ba5f01d5dfe3dd894a67f2bfa2b8f57c439e353dc0"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1004_head_2.png",
+      "size": 56290,
+      "sha256": "b67b9418d7dd60528239f5986c2d3eecaeb1f43a283127fe3975585a0af07954"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1005_head_1.png",
+      "size": 32496,
+      "sha256": "9db7176f20bc2e46e8b21ad0aabfed9661dbd5e1ec276f7e080b1523cdd9762c"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1005_head_2.png",
+      "size": 34495,
+      "sha256": "3626c224ecf3e02264b729d675a0d6e1c116541bcd37c14038559d6cece5553c"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1006_head_1.png",
+      "size": 76160,
+      "sha256": "b447dbd44d37eae89e7c8f2640161aa91979580e71a040323f3d013da768c43a"
+    },
+    {
+      "path": "assets/角色/头部分层/role_1512_1006_head_2.png",
+      "size": 74181,
+      "sha256": "6b3b8083e246386cc85db77984e4b46fa3801d796ef0c1be5a08de49c60789ac"
+    },
+    {
       "path": "assets/角色/头部分层/role_1601_1001_head_1.png",
       "size": 41999,
       "sha256": "ae7d9cc4632ca9961e0ef85a5bc2e605bbb4bf844ec43a8bbb0ed1cd64f6e75f"
@@ -8043,6 +8323,36 @@
       "sha256": "3f8f4974858dbbbfca77663d2951471ac5c9070ed1faf5e6688171c7f3349273"
     },
     {
+      "path": "assets/角色/完整图/role_1312_1001.png",
+      "size": 51922,
+      "sha256": "4908413a8351ea94e69e687bc06fa0c50fa73a5dc34a12e49b310da9a7d74018"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1002.png",
+      "size": 185312,
+      "sha256": "c0e511b38de75881bd67be5e5fa486f7a27db7c706cd244ae6822dc117a29694"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1003.png",
+      "size": 43716,
+      "sha256": "574732d9e9c9e6a3ca3ea80cd4d61e6f522cb9e5db3f481f21f9437c56d8738e"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1004.png",
+      "size": 62998,
+      "sha256": "0ba3af9f865f17e79ee6517eca0fe6a796e2a56596409f923f911dbb65f7d74d"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1005.png",
+      "size": 36455,
+      "sha256": "0a3d0a7ee712d22bc5c68a5c23121364ba3b08298676a3e28574e9bae2337d12"
+    },
+    {
+      "path": "assets/角色/完整图/role_1312_1006.png",
+      "size": 77648,
+      "sha256": "ec834aaf6889da5c39b43f3d2a0074a6feac5c9a40225253f44855be24e7cc34"
+    },
+    {
       "path": "assets/角色/完整图/role_1402_1001.png",
       "size": 46286,
       "sha256": "ad469017214cf131c4b6645f38261dbc45f3ea478d2ba471b4f076ea339c0be8"
@@ -8553,6 +8863,36 @@
       "sha256": "351e4c8419c62e8493deda191711adef1a81ea472392b9a12cc44884d338666f"
     },
     {
+      "path": "assets/角色/完整图/role_1512_1001.png",
+      "size": 46765,
+      "sha256": "1a90b34c77edfa4f3f08289118dc8c2dcb8cd69940763ee99ba9be8f8cba13be"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1002.png",
+      "size": 190591,
+      "sha256": "6c9e7bb0d89463b84848429f62f5c385a678e93abe8bc08c882ee32e5b21e51b"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1003.png",
+      "size": 47831,
+      "sha256": "40a3d3527e21068665373c8dfe1457a25bba093b4de09a4e25972d37fc74edef"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1004.png",
+      "size": 66221,
+      "sha256": "5806bedcf7bd8682b0d99ecc0e752d1704f1cfe847a73fdb11e482b5e7faeb7c"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1005.png",
+      "size": 33763,
+      "sha256": "349406cc0016ea6c059239a163bb83274c0f36de267b8a230e851ffd1d981ca8"
+    },
+    {
+      "path": "assets/角色/完整图/role_1512_1006.png",
+      "size": 91478,
+      "sha256": "336473f6a77936db5c164bdfaf10f3a6ec01e17079316291cd327961bf69df13"
+    },
+    {
       "path": "assets/角色/完整图/role_1601_1001.png",
       "size": 46773,
       "sha256": "0639cb873c2700def2ac8ebd305679a96c9d7202938e634c00968299f6ef9656"
@@ -8711,6 +9051,21 @@
       "path": "assets/角色/完整图/role_1610_1006.png",
       "size": 46389,
       "sha256": "08e4471e04d0fb713797c2a475f9fb17abae6d99dc5baff78487e448d16639d2"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
+      "size": 40238,
+      "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
+      "size": 39528,
+      "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9"
+    },
+    {
+      "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
+      "size": 44478,
+      "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c"
     },
     {
       "path": "assets/角色/身体分层/role_1102_1001_body_1.png",
@@ -10603,6 +10958,96 @@
       "sha256": "4b437cb17d7a22e89c6ff42fbecb05dadeb1d53d21b4579f5dc4fa0721a3cf1b"
     },
     {
+      "path": "assets/角色/身体分层/role_1312_1001_body_1.png",
+      "size": 8795,
+      "sha256": "56f8e6dcb87c38b50ef56acb61edb54b054948a4b9109fa4ce76998f9a74b47c"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1001_body_2.png",
+      "size": 9045,
+      "sha256": "a9d795f4c97f6137d353dc4c5a32e1f3483ca400bdf5a567c5447d6b2a250518"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1001_body_3.png",
+      "size": 9375,
+      "sha256": "ca72f13068c98f4d8e068d3f3105efbd71686fd0b0c8ce7b5d898ebabdf65339"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1002_body_1.png",
+      "size": 14692,
+      "sha256": "82ee636139341c4e4a9c9184c674f687de9e1c741a1ef3dd61f8a129909a1a29"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1002_body_2.png",
+      "size": 14336,
+      "sha256": "58716eb859f45ebd52820592470238ef6184dc39a533ae77de682e0080577dd2"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1002_body_3.png",
+      "size": 14320,
+      "sha256": "6c8f3954c5b01cfaa9fafbc56abc0198011f3a02a59965b828d2c120a1927674"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1003_body_1.png",
+      "size": 10696,
+      "sha256": "0c8f776c186379deb51eeb9bbf36bc9d9005d7678aab376a0cc4e49b7f7cec3d"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1003_body_2.png",
+      "size": 11489,
+      "sha256": "961f26768814da362ffaf7e3fcc1b89a3103b9fe3710fd2e03c87eae3ca630eb"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1003_body_3.png",
+      "size": 10922,
+      "sha256": "561636a85ced8eb44adaf8c01b8d68cb9c7cba1202cf9ce4b2d32dd8754d4914"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1004_body_1.png",
+      "size": 14851,
+      "sha256": "f626b7d5cc8455fa432f7226d3f038d14b61f7c78a6769761512ad0db10bfde7"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1004_body_2.png",
+      "size": 15216,
+      "sha256": "1c77e723d664ba066ea5bc5276659c8f47078dccc1b5e480dfeeff8b1686cd5f"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1004_body_3.png",
+      "size": 44889,
+      "sha256": "3acc7334731b50f5de7185342bc0da590df1f6e64752b0a580b2781f0618d365"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1005_body_1.png",
+      "size": 5794,
+      "sha256": "7f7ffe3b3e2c8b76dacd032a1065a8068d098afc2b700672af4b0bc2c813d208"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1005_body_2.png",
+      "size": 5919,
+      "sha256": "4bae7b686cfe315ccc73190aad0d7eefd72a493675bc042fa22f5408149fc020"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1005_body_3.png",
+      "size": 6380,
+      "sha256": "bfdfef975f9973260e688acccfa30d31065e5d1ff8f363a4f1c65a3bba76c987"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1006_body_1.png",
+      "size": 22600,
+      "sha256": "549b6230bfd4d241decd275384eeb024b340a337c348a8f4d90d19887bfd5937"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1006_body_2.png",
+      "size": 24605,
+      "sha256": "507d8134e2b54b0f053a5ce49f3da0ae180c6c7f01a26c6bf6e7a9a1e96a746e"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1312_1006_body_3.png",
+      "size": 23188,
+      "sha256": "4988b69d5c7df168020b100a9d48b35702b4862dfc4f6728b7c827da7c44c905"
+    },
+    {
       "path": "assets/角色/身体分层/role_1402_1001_body_1.png",
       "size": 9117,
       "sha256": "b4566d90da3675cd9a372e7ee58abe0a225de8dc6bc0e68e72707fec06125565"
@@ -12131,6 +12576,96 @@
       "path": "assets/角色/身体分层/role_1510_1006_body_3.png",
       "size": 12283,
       "sha256": "d1ee2c9356e5b924af7a841dc1715d55a89c1e6124d055d8717a6e04c153f84f"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1001_body_1.png",
+      "size": 10697,
+      "sha256": "fc9e19570466e04e8fcf7e0b1c29404e365a03ca295e07e94451f1ee3666e32a"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1001_body_2.png",
+      "size": 10668,
+      "sha256": "fc6bf572c5450f1ed80f452e3fc5673538e5fdf05981feeaeac60b6149e7ab27"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1001_body_3.png",
+      "size": 10258,
+      "sha256": "99ce450608b0ee4cb2e0d075b7c913d5be7fead9d9d1a454e610d6ea49b364c2"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1002_body_1.png",
+      "size": 15511,
+      "sha256": "8b9ff57d3d51574e5a501e66aa904763772c9c59d90389e4044a45260184fe41"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1002_body_2.png",
+      "size": 15451,
+      "sha256": "dcee40621783b1b3015f2885a02b7e654040dcd3c6e8348c98b595548d4ae1ad"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1002_body_3.png",
+      "size": 15437,
+      "sha256": "88c230b4007150760ec83289d9346421bb2a8ca5fbcabc44a108a4626f273dff"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1003_body_1.png",
+      "size": 11397,
+      "sha256": "604c49c7c3c2610ecadecd1f15dd420ccd0ce4039cc7af7835a6296430896b84"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1003_body_2.png",
+      "size": 12137,
+      "sha256": "b2f00a6a91f51ec87c1f6a1ace64033ec09e0108c4490bebe130b5662c412ac5"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1003_body_3.png",
+      "size": 10959,
+      "sha256": "964bd599a3ff930ee37179e595edda998907260ae42106f58f7690d04ab2d444"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1004_body_1.png",
+      "size": 17722,
+      "sha256": "3563f350a52239c81043d400446918b5a832e8387f3bf423429ce4c10a3a9610"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1004_body_2.png",
+      "size": 17675,
+      "sha256": "3c991c89ec2649ae8b9f5440a0bc0b08e3cac2270da84409c25d448b5f84c19d"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1004_body_3.png",
+      "size": 17683,
+      "sha256": "8819b812433bf63c09a77087dec0ec9d13e3341f574fdf9d5d8e06c3444a1004"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1005_body_1.png",
+      "size": 5969,
+      "sha256": "508f310b53b9de9315f1dfa0ef405487a8a91a1a7043abd6fd08f00902cc4877"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1005_body_2.png",
+      "size": 6551,
+      "sha256": "035ede4012013a2521a26b035182a42c377005029a21c92dd2ef6479f9a79d5c"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1005_body_3.png",
+      "size": 6259,
+      "sha256": "2a66a67ff4e06287c04bfe6fa69308d30228b719782fdd26109c62f906f7a403"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1006_body_1.png",
+      "size": 21448,
+      "sha256": "c8e682c8c510dbe8f36d9412df84efa554ade65669c324b567d3435db35ed975"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1006_body_2.png",
+      "size": 23626,
+      "sha256": "4fcb2eacd399ace5868a005185014fac2a0816687f2a22375467c868d7350e81"
+    },
+    {
+      "path": "assets/角色/身体分层/role_1512_1006_body_3.png",
+      "size": 22925,
+      "sha256": "832e9bcc885e34130cfa14080b72fc33c765735195f86565480d76c7a27d18a3"
     },
     {
       "path": "assets/角色/身体分层/role_1601_1001_body_1.png",
@@ -13961,21 +14496,6 @@
       "path": "assets/配件/素材图/accessory_1134.png",
       "size": 31055,
       "sha256": "432b0587e3cf9eeb84f649c0b252bde56c4bb32e72a7b450f288238e946354dd"
-    },
-    {
-      "path": "assets/角色/版本/1.0.5/完整图/role_1506_1001.png",
-      "size": 44478,
-      "sha256": "d6145966be3298fc33215ed4494a261db215f7a64651f407f183c47688301b7c"
-    },
-    {
-      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_1.png",
-      "size": 40238,
-      "sha256": "9973efb4be3846855f4649aaa22c8ae1ed103e9540b59f8e4f0205717ef29adf"
-    },
-    {
-      "path": "assets/角色/版本/1.0.5/头部分层/role_1506_1001_head_2.png",
-      "size": 39528,
-      "sha256": "c11ef58de6c9ab0e741e99c54d7db56e6a2a025f67eaf4b1b452e8f3dbbf30e9"
     }
   ]
 }

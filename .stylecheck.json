@@ -1,0 +1,19 @@
+{
+  "include": [
+    "*.md",
+    "scripts/**",
+    "tests/**",
+    "schemas/**",
+    ".github/**",
+    "site/src/**",
+    "site/scripts/**",
+    "site/*.mjs",
+    "site/*.json"
+  ],
+  "exclude": [
+    "docs/superpowers/**",
+    "docs/releases/**",
+    "docs/images/**",
+    "**/package-lock.json"
+  ]
+}

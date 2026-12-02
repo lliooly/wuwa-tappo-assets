@@ -65,6 +65,8 @@ python3 scripts/verify-assets.py
 
 ### 本地运行在线图鉴
 
+独立 Checks 工作流在 main 推送、PR 和手动触发时校验素材与来源证据，并构建图鉴，不部署网站。现有 Pages 工作流负责正式部署。父工作区可用 `make check-assets` 运行素材校验；每次更新的日志与依赖维护要求见 [维护规则](AGENTS.md)。
+
 需要 Node.js 22 和 npm。图库使用 Astro 7.2.8 构建，`npm ci` 根据锁文件安装依赖；开发和构建前会自动从素材索引生成图库数据。
 
 ```bash
@@ -110,3 +112,9 @@ npm run preview
 - [字体来源与许可](docs/字体授权.md)
 
 仓库没有适用于全部内容的根级许可证，也没有为游戏美术、角色、标识或 SDK 内容授予 MIT、CC 等开放许可。`LICENSES/` 中的许可证仅对应相关第三方字体，不能用于推断其他素材的授权状态。权利人可通过 [版权与删除请求 Issue 模板](https://github.com/lliooly/wuwa-tappo-assets/issues/new?template=rights.yml) 联系维护者；请勿在公开 Issue 中提交身份证件、住址、电话等敏感信息。也可使用 [GitHub 正式内容移除流程](https://docs.github.com/en/site-policy/content-removal-policies/submitting-content-removal-requests)。
+
+## 开发规范与报告
+
+新增源码遵循 `.editorconfig`，运行 `python3 scripts/check-style.py` 和 `python3 -m unittest discover -s tests -p 'test_*.py'` 检查格式与报告契约。原始素材、来源快照和历史证据不做批量格式化。
+
+新审计报告和日志从同一份 JSON 生成，旧日志保留，详见 [报告格式](docs/更新报告格式.md)。任务完成条件和检查结果记录在 `docs/tasks/`。
